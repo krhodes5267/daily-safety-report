@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-10",
-  "generated_at": "2026-12-10 00:46:16",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11 03:12:42",
   "overall_pct": 91.7,
-  "total_employees": 1067,
-  "compliant_count": 978,
+  "total_employees": 1068,
+  "compliant_count": 979,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
-      "total": 720,
-      "compliant": 663,
+      "total": 721,
+      "compliant": 664,
       "pct": 92.1
     },
     "BTI": {
@@ -49,9 +49,9 @@
       "pct": 100.0
     },
     "Corporate": {
-      "total": 62,
+      "total": 63,
       "compliant": 62,
-      "pct": 100.0
+      "pct": 98.4
     },
     "Drilling Tools": {
       "total": 6,
@@ -70,8 +70,8 @@
     },
     "Pit Lining": {
       "total": 20,
-      "compliant": 19,
-      "pct": 95.0
+      "compliant": 20,
+      "pct": 100.0
     },
     "Poly Pipe": {
       "total": 52,
@@ -124,9 +124,9 @@
   "by_company_location": {
     "BRHAS": {
       "Corporate": {
-        "total": 62,
+        "total": 63,
         "compliant": 62,
-        "pct": 100.0
+        "pct": 98.4
       },
       "Bryan": {
         "total": 43,
@@ -135,8 +135,8 @@
       },
       "Midland": {
         "total": 276,
-        "compliant": 261,
-        "pct": 94.6
+        "compliant": 262,
+        "pct": 94.9
       },
       "Jourdanton": {
         "total": 32,
@@ -251,9 +251,9 @@
   "by_division_location": {
     "Corporate": {
       "Corporate": {
-        "total": 62,
+        "total": 63,
         "compliant": 62,
-        "pct": 100.0
+        "pct": 98.4
       }
     },
     "Casing": {
@@ -313,8 +313,8 @@
     "Pit Lining": {
       "Midland": {
         "total": 20,
-        "compliant": 19,
-        "pct": 95.0
+        "compliant": 20,
+        "pct": 100.0
       }
     },
     "Rathole": {
@@ -424,9 +424,9 @@
   },
   "by_location": {
     "Corporate": {
-      "total": 62,
+      "total": 63,
       "compliant": 62,
-      "pct": 100.0
+      "pct": 98.4
     },
     "Bryan": {
       "total": 43,
@@ -435,8 +435,8 @@
     },
     "Midland": {
       "total": 582,
-      "compliant": 541,
-      "pct": 93.0
+      "compliant": 542,
+      "pct": 93.1
     },
     "Jourdanton": {
       "total": 32,
@@ -544,6 +544,22 @@
       "total_assigned": 1,
       "incomplete_training_names": [
         "CSG - Overhead Crane Training"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Scott Lassila",
+      "company": "BRHAS",
+      "division": "Corporate",
+      "yard": "Corporate",
+      "percent_complete": 0,
+      "incomplete_count": 2,
+      "complete_count": 0,
+      "total_assigned": 2,
+      "incomplete_training_names": [
+        "HSE - Hydrogen Sulfide Protection (H2S) - Safety",
+        "HSE - Basin United"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -700,25 +716,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Jesus Martinez Gomez",
-      "company": "BRHAS",
-      "division": "Shop",
-      "yard": "Midland",
-      "percent_complete": 69,
-      "incomplete_count": 12,
-      "complete_count": 27,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Fatigue & Fit For Duty",
-        "HSE - Bloodborne Pathogen - Awareness",
-        "HSE - Basic First Aid ",
-        "HSE - Excavation & Trenching",
-        "HSE - Ladder Safety"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "James Bradford Jr",
       "company": "BRHAS",
       "division": "Rathole",
@@ -829,44 +826,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Francisco Deloera Jr",
-      "company": "Permian",
-      "division": "Rentals",
-      "yard": "Midland",
-      "percent_complete": 77,
-      "incomplete_count": 9,
-      "complete_count": 30,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Emergency Response Plans",
-        "HSE - Fire Protection",
-        "HSE - Benzene Awareness- 0.15",
-        "HSE - Fatigue & Fit For Duty",
-        "HSE - Bloodborne Pathogen - Awareness"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Brent Graves",
-      "company": "Permian",
-      "division": "Rentals",
-      "yard": "Midland",
-      "percent_complete": 77,
-      "incomplete_count": 9,
-      "complete_count": 30,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Incident Reporting",
-        "HSE - Lock Out/Tag Out ",
-        "HSE - Hot Work - Welding, Cutting, and Brazing",
-        "HSE - Heat Management",
-        "HSE - NORM - Awareness"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Angel Meza",
       "company": "BRHAS",
       "division": "Casing",
@@ -956,6 +915,25 @@
         "HSE - Respiratory Protection ",
         "HSE - Cold Weather Management",
         "HSE - Job Safety and Environmental Analysis"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Jesus Martinez Gomez",
+      "company": "BRHAS",
+      "division": "Shop",
+      "yard": "Midland",
+      "percent_complete": 82,
+      "incomplete_count": 7,
+      "complete_count": 32,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Fatigue & Fit For Duty",
+        "HSE - Bloodborne Pathogen - Awareness",
+        "HSE - Excavation & Trenching",
+        "HSE - Fall Protection",
+        "HSE - Personal Protective Equipment (PPE)"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1075,6 +1053,25 @@
       "days_since_assignment": 0
     },
     {
+      "employee_name": "Francisco Deloera Jr",
+      "company": "Permian",
+      "division": "Rentals",
+      "yard": "Midland",
+      "percent_complete": 85,
+      "incomplete_count": 6,
+      "complete_count": 33,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Emergency Response Plans",
+        "HSE - Benzene Awareness- 0.15",
+        "HSE - Fatigue & Fit For Duty",
+        "HSE - Bloodborne Pathogen - Awareness",
+        "HSE - Excavation & Trenching"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
       "employee_name": "Nereo Frausto III",
       "company": "BRHAS",
       "division": "Casing",
@@ -1123,6 +1120,25 @@
         "HSE - Hand & Portable Power Tools",
         "HSE - Hand Protection and Placement",
         "HSE - Cold Weather Management",
+        "HSE - Job Safety and Environmental Analysis"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Brent Graves",
+      "company": "Permian",
+      "division": "Rentals",
+      "yard": "Midland",
+      "percent_complete": 87,
+      "incomplete_count": 5,
+      "complete_count": 34,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Lock Out/Tag Out ",
+        "HSE - Hot Work - Welding, Cutting, and Brazing",
+        "HSE - Ladder Safety",
+        "HSE - Lifting & Back Safety",
         "HSE - Job Safety and Environmental Analysis"
       ],
       "status": "In Progress",
@@ -1436,24 +1452,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Francisco Rodriguez",
-      "company": "BRHAS",
-      "division": "Shop",
-      "yard": "Levelland",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 35,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Steven Ruiz",
       "company": "Permian",
       "division": "Rentals",
@@ -1588,23 +1586,6 @@
         "HSE - Cold Weather Management",
         "HSE - Job Safety and Environmental Analysis",
         "HSE - Order & Housekeeping"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Ricardo Gonzalez",
-      "company": "BRHAS",
-      "division": "Pit Lining",
-      "yard": "Midland",
-      "percent_complete": 92,
-      "incomplete_count": 3,
-      "complete_count": 35,
-      "total_assigned": 38,
-      "incomplete_training_names": [
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -2017,6 +1998,21 @@
       "total_assigned": 39,
       "incomplete_training_names": [
         "HSE - Hand & Portable Power Tools"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Francisco Rodriguez",
+      "company": "BRHAS",
+      "division": "Shop",
+      "yard": "Levelland",
+      "percent_complete": 97,
+      "incomplete_count": 1,
+      "complete_count": 38,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Stop Work Authority"
       ],
       "status": "In Progress",
       "days_since_assignment": 0

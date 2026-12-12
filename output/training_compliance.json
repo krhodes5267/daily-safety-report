@@ -1,15 +1,15 @@
 {
-  "report_date": "2026-12-11",
-  "generated_at": "2026-12-11 03:12:42",
-  "overall_pct": 91.7,
-  "total_employees": 1068,
-  "compliant_count": 979,
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12 03:11:22",
+  "overall_pct": 91.8,
+  "total_employees": 1065,
+  "compliant_count": 978,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
-      "total": 721,
-      "compliant": 664,
-      "pct": 92.1
+      "total": 718,
+      "compliant": 663,
+      "pct": 92.3
     },
     "BTI": {
       "total": 52,
@@ -50,8 +50,8 @@
     },
     "Corporate": {
       "total": 63,
-      "compliant": 62,
-      "pct": 98.4
+      "compliant": 63,
+      "pct": 100.0
     },
     "Drilling Tools": {
       "total": 6,
@@ -79,14 +79,14 @@
       "pct": 92.3
     },
     "Rathole": {
-      "total": 135,
-      "compliant": 118,
-      "pct": 87.4
+      "total": 133,
+      "compliant": 117,
+      "pct": 88.0
     },
     "Shop": {
-      "total": 19,
-      "compliant": 9,
-      "pct": 47.4
+      "total": 18,
+      "compliant": 8,
+      "pct": 44.4
     }
   },
   "by_yard": {
@@ -125,8 +125,8 @@
     "BRHAS": {
       "Corporate": {
         "total": 63,
-        "compliant": 62,
-        "pct": 98.4
+        "compliant": 63,
+        "pct": 100.0
       },
       "Bryan": {
         "total": 43,
@@ -144,9 +144,9 @@
         "pct": 93.8
       },
       "Levelland": {
-        "total": 83,
-        "compliant": 67,
-        "pct": 80.7
+        "total": 82,
+        "compliant": 66,
+        "pct": 80.5
       },
       "Hobbs": {
         "total": 51,
@@ -194,9 +194,9 @@
         "pct": 75.0
       },
       "Unassigned": {
-        "total": 8,
-        "compliant": 5,
-        "pct": 62.5
+        "total": 6,
+        "compliant": 4,
+        "pct": 66.7
       },
       "San Angelo": {
         "total": 1,
@@ -252,8 +252,8 @@
     "Corporate": {
       "Corporate": {
         "total": 63,
-        "compliant": 62,
-        "pct": 98.4
+        "compliant": 63,
+        "pct": 100.0
       }
     },
     "Casing": {
@@ -305,9 +305,9 @@
         "pct": 44.4
       },
       "Levelland": {
-        "total": 10,
-        "compliant": 5,
-        "pct": 50.0
+        "total": 9,
+        "compliant": 4,
+        "pct": 44.4
       }
     },
     "Pit Lining": {
@@ -349,9 +349,9 @@
         "pct": 75.0
       },
       "Unassigned": {
-        "total": 7,
-        "compliant": 4,
-        "pct": 57.1
+        "total": 5,
+        "compliant": 3,
+        "pct": 60.0
       },
       "Midland": {
         "total": 14,
@@ -425,8 +425,8 @@
   "by_location": {
     "Corporate": {
       "total": 63,
-      "compliant": 62,
-      "pct": 98.4
+      "compliant": 63,
+      "pct": 100.0
     },
     "Bryan": {
       "total": 43,
@@ -444,9 +444,9 @@
       "pct": 93.8
     },
     "Levelland": {
-      "total": 110,
-      "compliant": 88,
-      "pct": 80.0
+      "total": 109,
+      "compliant": 87,
+      "pct": 79.8
     },
     "Hobbs": {
       "total": 51,
@@ -499,9 +499,9 @@
       "pct": 75.0
     },
     "Unassigned": {
-      "total": 14,
-      "compliant": 11,
-      "pct": 78.6
+      "total": 12,
+      "compliant": 10,
+      "pct": 83.3
     },
     "San Angelo": {
       "total": 1,
@@ -549,22 +549,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Scott Lassila",
-      "company": "BRHAS",
-      "division": "Corporate",
-      "yard": "Corporate",
-      "percent_complete": 0,
-      "incomplete_count": 2,
-      "complete_count": 0,
-      "total_assigned": 2,
-      "incomplete_training_names": [
-        "HSE - Hydrogen Sulfide Protection (H2S) - Safety",
-        "HSE - Basin United"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Freddy Solis",
       "company": "BRHAS",
       "division": "Shop",
@@ -598,24 +582,6 @@
         "HSE - Incident Reporting",
         "HSE - Spotter Safety Training",
         "HSE - Driver Safety "
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Armando Nayares",
-      "company": "BRHAS",
-      "division": "Rathole",
-      "yard": "Unassigned",
-      "percent_complete": 43,
-      "incomplete_count": 4,
-      "complete_count": 3,
-      "total_assigned": 7,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1053,25 +1019,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Francisco Deloera Jr",
-      "company": "Permian",
-      "division": "Rentals",
-      "yard": "Midland",
-      "percent_complete": 85,
-      "incomplete_count": 6,
-      "complete_count": 33,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Emergency Response Plans",
-        "HSE - Benzene Awareness- 0.15",
-        "HSE - Fatigue & Fit For Duty",
-        "HSE - Bloodborne Pathogen - Awareness",
-        "HSE - Excavation & Trenching"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Nereo Frausto III",
       "company": "BRHAS",
       "division": "Casing",
@@ -1083,25 +1030,6 @@
       "incomplete_training_names": [
         "HSE - Ladder Safety",
         "HSE - Hand & Portable Power Tools"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Randall Mull",
-      "company": "Transcend",
-      "division": "TD Rig 18",
-      "yard": "Midland",
-      "percent_complete": 85,
-      "incomplete_count": 6,
-      "complete_count": 34,
-      "total_assigned": 40,
-      "incomplete_training_names": [
-        "HSE - Silica Awareness",
-        "HSE - Personal Protective Equipment (PPE)",
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1156,6 +1084,25 @@
       "incomplete_training_names": [
         "HSE - Hand Protection and Placement",
         "HSE - Cold Weather Management",
+        "HSE - Job Safety and Environmental Analysis",
+        "HSE - Order & Housekeeping",
+        "HSE - Stop Work Authority"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Randall Mull",
+      "company": "Transcend",
+      "division": "TD Rig 18",
+      "yard": "Midland",
+      "percent_complete": 88,
+      "incomplete_count": 5,
+      "complete_count": 35,
+      "total_assigned": 40,
+      "incomplete_training_names": [
+        "HSE - Silica Awareness",
+        "HSE - Personal Protective Equipment (PPE)",
         "HSE - Job Safety and Environmental Analysis",
         "HSE - Order & Housekeeping",
         "HSE - Stop Work Authority"
@@ -1321,24 +1268,6 @@
         "HSE - Job Safety and Environmental Analysis",
         "HSE - Order & Housekeeping",
         "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Apolonio Damian",
-      "company": "Transcend",
-      "division": "TD Rig 2",
-      "yard": "Midland",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 36,
-      "total_assigned": 40,
-      "incomplete_training_names": [
-        "HSE - Hand & Portable Power Tools",
-        "HSE - Hand Protection and Placement",
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1591,23 +1520,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Jose Guedea",
-      "company": "Transcend",
-      "division": "TD Rig 4",
-      "yard": "Midland",
-      "percent_complete": 92,
-      "incomplete_count": 3,
-      "complete_count": 37,
-      "total_assigned": 40,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Kevin Lamae",
       "company": "BRHAS",
       "division": "Casing",
@@ -1705,6 +1617,38 @@
         "HSE - Cold Weather Management",
         "HSE - Job Safety and Environmental Analysis",
         "HSE - Order & Housekeeping"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Apolonio Damian",
+      "company": "Transcend",
+      "division": "TD Rig 2",
+      "yard": "Midland",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 38,
+      "total_assigned": 40,
+      "incomplete_training_names": [
+        "HSE - Hand Protection and Placement",
+        "HSE - Cold Weather Management"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Francisco Deloera Jr",
+      "company": "Permian",
+      "division": "Rentals",
+      "yard": "Midland",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 37,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Benzene Awareness- 0.15",
+        "HSE - Bloodborne Pathogen - Awareness"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -2043,6 +1987,21 @@
       "total_assigned": 40,
       "incomplete_training_names": [
         "HSE - Respiratory Protection "
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Jose Guedea",
+      "company": "Transcend",
+      "division": "TD Rig 4",
+      "yard": "Midland",
+      "percent_complete": 98,
+      "incomplete_count": 1,
+      "complete_count": 39,
+      "total_assigned": 40,
+      "incomplete_training_names": [
+        "HSE - Cold Weather Management"
       ],
       "status": "In Progress",
       "days_since_assignment": 0

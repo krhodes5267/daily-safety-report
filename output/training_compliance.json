@@ -1,15 +1,15 @@
 {
-  "report_date": "2026-12-13",
-  "generated_at": "2026-12-13 01:58:14",
-  "overall_pct": 92.2,
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14 01:43:48",
+  "overall_pct": 92.4,
   "total_employees": 1065,
-  "compliant_count": 982,
+  "compliant_count": 984,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
       "total": 718,
-      "compliant": 664,
-      "pct": 92.5
+      "compliant": 666,
+      "pct": 92.8
     },
     "BTI": {
       "total": 52,
@@ -65,8 +65,8 @@
     },
     "Fencing": {
       "total": 11,
-      "compliant": 9,
-      "pct": 81.8
+      "compliant": 10,
+      "pct": 90.9
     },
     "Pit Lining": {
       "total": 20,
@@ -80,8 +80,8 @@
     },
     "Rathole": {
       "total": 133,
-      "compliant": 117,
-      "pct": 88.0
+      "compliant": 118,
+      "pct": 88.7
     },
     "Shop": {
       "total": 18,
@@ -135,8 +135,8 @@
       },
       "Midland": {
         "total": 276,
-        "compliant": 263,
-        "pct": 95.3
+        "compliant": 264,
+        "pct": 95.7
       },
       "Jourdanton": {
         "total": 32,
@@ -195,8 +195,8 @@
       },
       "Unassigned": {
         "total": 6,
-        "compliant": 4,
-        "pct": 66.7
+        "compliant": 5,
+        "pct": 83.3
       },
       "San Angelo": {
         "total": 1,
@@ -350,8 +350,8 @@
       },
       "Unassigned": {
         "total": 5,
-        "compliant": 3,
-        "pct": 60.0
+        "compliant": 4,
+        "pct": 80.0
       },
       "Midland": {
         "total": 14,
@@ -410,8 +410,8 @@
     "Fencing": {
       "Midland": {
         "total": 11,
-        "compliant": 9,
-        "pct": 81.8
+        "compliant": 10,
+        "pct": 90.9
       }
     },
     "Construction": {
@@ -435,8 +435,8 @@
     },
     "Midland": {
       "total": 582,
-      "compliant": 546,
-      "pct": 93.8
+      "compliant": 547,
+      "pct": 94.0
     },
     "Jourdanton": {
       "total": 32,
@@ -500,8 +500,8 @@
     },
     "Unassigned": {
       "total": 12,
-      "compliant": 10,
-      "pct": 83.3
+      "compliant": 11,
+      "pct": 91.7
     },
     "San Angelo": {
       "total": 1,
@@ -657,25 +657,6 @@
         "HSE - Heat Management",
         "HSE - Bloodborne Pathogen - Awareness",
         "HSE - Excavation & Trenching",
-        "HSE - Ladder Safety"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Steven Ortega",
-      "company": "BRHAS",
-      "division": "Fencing",
-      "yard": "Midland",
-      "percent_complete": 72,
-      "incomplete_count": 11,
-      "complete_count": 28,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Heat Management",
-        "HSE - SPCC (Spill Prevention Control and Countermeasure)",
-        "HSE - NORM - Awareness",
-        "HSE - SSE Program",
         "HSE - Ladder Safety"
       ],
       "status": "In Progress",
@@ -1199,24 +1180,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Jose Chavez",
-      "company": "BRHAS",
-      "division": "Rathole",
-      "yard": "Unassigned",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 35,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Robert Cole",
       "company": "BRHAS",
       "division": "Casing",
@@ -1550,23 +1513,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Mario Ramirez Orozco",
-      "company": "BRHAS",
-      "division": "Rathole",
-      "yard": "Unassigned",
-      "percent_complete": 92,
-      "incomplete_count": 3,
-      "complete_count": 36,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Clarence Roberts Jr",
       "company": "BRHAS",
       "division": "Rathole",
@@ -1754,6 +1700,21 @@
       "total_assigned": 39,
       "incomplete_training_names": [
         "HSE - Order & Housekeeping"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Jose Chavez",
+      "company": "BRHAS",
+      "division": "Rathole",
+      "yard": "Unassigned",
+      "percent_complete": 97,
+      "incomplete_count": 1,
+      "complete_count": 38,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Cold Weather Management"
       ],
       "status": "In Progress",
       "days_since_assignment": 0

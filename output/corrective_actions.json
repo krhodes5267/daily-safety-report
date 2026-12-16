@@ -1,9 +1,9 @@
 {
   "report_date": "2026-12-16",
-  "generated_at": "2026-12-16 04:46:00",
+  "generated_at": "2026-12-16 19:55:58",
   "summary": {
-    "total_open": 713,
-    "total_overdue": 357,
+    "total_open": 719,
+    "total_overdue": 356,
     "by_assignee": {
       "Sergio Damian Martinez Salazar": {
         "total": 4,
@@ -270,7 +270,7 @@
         "overdue": 1
       },
       "John Covington": {
-        "total": 130,
+        "total": 131,
         "overdue": 86
       },
       "Miguel Gamboa": {
@@ -582,7 +582,7 @@
         "overdue": 1
       },
       "Brallan Buffington": {
-        "total": 4,
+        "total": 5,
         "overdue": 4
       },
       "Michael Magana": {
@@ -622,8 +622,8 @@
         "overdue": 0
       },
       "Billy Lamb": {
-        "total": 4,
-        "overdue": 4
+        "total": 3,
+        "overdue": 3
       },
       "Brandon Tijerina": {
         "total": 1,
@@ -661,10 +661,6 @@
         "total": 1,
         "overdue": 0
       },
-      "Phillip Bourland": {
-        "total": 1,
-        "overdue": 0
-      },
       "Ashton Wrather": {
         "total": 2,
         "overdue": 2
@@ -688,6 +684,10 @@
       "Daevondrae Lewis": {
         "total": 1,
         "overdue": 0
+      },
+      "Jose Muro": {
+        "total": 6,
+        "overdue": 0
       }
     },
     "by_origin_form": {
@@ -695,7 +695,7 @@
       "RH - Rathole Field Assessment": 3,
       "Unknown (151673)": 4,
       "Unknown (156162)": 2,
-      "Observation Card": 66,
+      "Observation Card": 67,
       "Unknown (161108)": 2,
       "Unknown (156163)": 1,
       "Unknown (151875)": 56,
@@ -714,8 +714,8 @@
       "Unknown (239074)": 1,
       "JSA Log": 57,
       "CSG - Workplace Inspection": 1,
-      "CSG - Safety Casing Field Assessment": 46,
-      "TD - Rig Inspection": 19,
+      "CSG - Safety Casing Field Assessment": 45,
+      "TD - Rig Inspection": 25,
       "Unknown (153236)": 12,
       "Root Cause Analysis": 1,
       "TD - Observation Card": 6,
@@ -727,8 +727,8 @@
       "Unknown (241495)": 1
     },
     "by_age": {
-      "0-7 days": 5,
-      "8-30 days": 26,
+      "0-7 days": 13,
+      "8-30 days": 24,
       "31-60 days": 24,
       "61-90 days": 10,
       "90+ days": 648
@@ -10981,21 +10981,6 @@
       "overdue": true
     },
     {
-      "id": "h6x6khibn6agmtjp80ce",
-      "report_number": "94488092",
-      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/94488092",
-      "form_id": 199992,
-      "origin_form": "Equipment Inspection",
-      "division": "Shared",
-      "description": "None",
-      "assigned_to": "Billy Lamb",
-      "created_by": "Roger Gray",
-      "created_date": "2026-11-16",
-      "due_date": "2026-11-23",
-      "days_open": 30,
-      "overdue": true
-    },
-    {
       "id": "b3i2awqsu7f2j7l303y1",
       "report_number": "94410027",
       "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/94410027",
@@ -11169,21 +11154,6 @@
       "division": "Casing",
       "description": "Make sure we are sending whip checks on hoses",
       "assigned_to": "Midland Casing Shop",
-      "created_by": "Phillip Bourland",
-      "created_date": "2026-12-03",
-      "due_date": "",
-      "days_open": 13,
-      "overdue": false
-    },
-    {
-      "id": "1hy01pmoj85b88qe8jvj",
-      "report_number": "95638435",
-      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/95638435",
-      "form_id": 381707,
-      "origin_form": "CSG - Safety Casing Field Assessment",
-      "division": "Casing",
-      "description": "Trailer 3799 ",
-      "assigned_to": "Phillip Bourland",
       "created_by": "Phillip Bourland",
       "created_date": "2026-12-03",
       "due_date": "",
@@ -11428,6 +11398,126 @@
       "created_date": "2026-12-15",
       "due_date": "",
       "days_open": 1,
+      "overdue": false
+    },
+    {
+      "id": "b67z9faxpted5j1n0pkt",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Put missing bolts in generator covers",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "ev0z1mn87k2eb9vu95ph",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Fix items",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "h5eeoys6qyubxterm3xz",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Fix items",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "fqzujcdu9xldv0hzv1sz",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Multiple valve handles missing on pit\n\n",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "3v8y3zqju7gx1n3ftt2g",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Put bolts back in agitator control box\n",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "ndqad3hqiw7dlr1v11ej",
+      "report_number": "96684149",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96684149",
+      "form_id": 385365,
+      "origin_form": "TD - Rig Inspection",
+      "division": "Transcend",
+      "description": "Put bolt in floor",
+      "assigned_to": "Jose Muro",
+      "created_by": "Charles Langwell",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-31",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "p0kp6oyn8n5wwpv1eutx",
+      "report_number": "96611263",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96611263",
+      "form_id": 151085,
+      "origin_form": "Observation Card",
+      "division": "Shared",
+      "description": "Can you do a follow-up?",
+      "assigned_to": "Brallan Buffington",
+      "created_by": "John Confer",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-23",
+      "days_open": 0,
+      "overdue": false
+    },
+    {
+      "id": "n300cdvfjrl5vhh9canr",
+      "report_number": "96628134",
+      "kpa_link": "https://brhas-ees.kpaehs.com/forms/responses/view/96628134",
+      "form_id": 199992,
+      "origin_form": "Equipment Inspection",
+      "division": "Shared",
+      "description": "None",
+      "assigned_to": "John Covington",
+      "created_by": "Roger Gray",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-23",
+      "days_open": 0,
       "overdue": false
     }
   ]

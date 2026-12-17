@@ -1,19 +1,19 @@
 {
-  "report_date": "2026-12-16",
-  "generated_at": "2026-12-16 19:55:37",
-  "overall_pct": 92.9,
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17 16:26:50",
+  "overall_pct": 93.1,
   "total_employees": 1069,
-  "compliant_count": 993,
+  "compliant_count": 995,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
-      "total": 718,
-      "compliant": 666,
-      "pct": 92.8
+      "total": 717,
+      "compliant": 667,
+      "pct": 93.0
     },
     "BTI": {
-      "total": 52,
-      "compliant": 50,
+      "total": 53,
+      "compliant": 51,
       "pct": 96.2
     },
     "Transcend": {
@@ -39,9 +39,9 @@
       "pct": 88.9
     },
     "Casing": {
-      "total": 378,
-      "compliant": 356,
-      "pct": 94.2
+      "total": 377,
+      "compliant": 357,
+      "pct": 94.7
     },
     "Construction": {
       "total": 10,
@@ -116,9 +116,9 @@
       "pct": 88.9
     },
     "Laredo": {
-      "total": 47,
-      "compliant": 41,
-      "pct": 87.2
+      "total": 46,
+      "compliant": 42,
+      "pct": 91.3
     }
   },
   "by_company_location": {
@@ -164,9 +164,9 @@
         "pct": 98.4
       },
       "Laredo": {
-        "total": 47,
-        "compliant": 41,
-        "pct": 87.2
+        "total": 46,
+        "compliant": 42,
+        "pct": 91.3
       },
       "North Dakota": {
         "total": 6,
@@ -235,8 +235,8 @@
     },
     "BTI": {
       "Midland": {
-        "total": 52,
-        "compliant": 50,
+        "total": 53,
+        "compliant": 51,
         "pct": 96.2
       }
     },
@@ -283,9 +283,9 @@
         "pct": 98.4
       },
       "Laredo": {
-        "total": 47,
-        "compliant": 41,
-        "pct": 87.2
+        "total": 46,
+        "compliant": 42,
+        "pct": 91.3
       },
       "Unassigned": {
         "total": 1,
@@ -434,8 +434,8 @@
       "pct": 79.1
     },
     "Midland": {
-      "total": 586,
-      "compliant": 558,
+      "total": 587,
+      "compliant": 559,
       "pct": 95.2
     },
     "Jourdanton": {
@@ -469,9 +469,9 @@
       "pct": 98.4
     },
     "Laredo": {
-      "total": 47,
-      "compliant": 41,
-      "pct": 87.2
+      "total": 46,
+      "compliant": 42,
+      "pct": 91.3
     },
     "North Dakota": {
       "total": 6,
@@ -888,25 +888,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Gerardo Munoz",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Laredo",
-      "percent_complete": 82,
-      "incomplete_count": 7,
-      "complete_count": 31,
-      "total_assigned": 38,
-      "incomplete_training_names": [
-        "HSE - Hand & Portable Power Tools",
-        "HSE - Hand Protection and Placement",
-        "HSE - Respiratory Protection ",
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Xavier Navarrette",
       "company": "BRHAS",
       "division": "Shop",
@@ -921,22 +902,6 @@
         "HSE - Lifting & Back Safety",
         "HSE - Hand & Portable Power Tools",
         "HSE - Hand Protection and Placement"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Nereo Frausto III",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Laredo",
-      "percent_complete": 85,
-      "incomplete_count": 2,
-      "complete_count": 11,
-      "total_assigned": 13,
-      "incomplete_training_names": [
-        "HSE - Ladder Safety",
-        "HSE - Hand & Portable Power Tools"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -975,6 +940,25 @@
         "HSE - Ladder Safety",
         "HSE - Lifting & Back Safety",
         "HSE - Job Safety and Environmental Analysis"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Gerardo Munoz",
+      "company": "BRHAS",
+      "division": "Casing",
+      "yard": "Laredo",
+      "percent_complete": 87,
+      "incomplete_count": 5,
+      "complete_count": 33,
+      "total_assigned": 38,
+      "incomplete_training_names": [
+        "HSE - Hand Protection and Placement",
+        "HSE - Respiratory Protection ",
+        "HSE - Job Safety and Environmental Analysis",
+        "HSE - Order & Housekeeping",
+        "HSE - Stop Work Authority"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1138,24 +1122,6 @@
         "HSE - Job Safety and Environmental Analysis",
         "HSE - Order & Housekeeping",
         "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Jesus Martinez Gomez",
-      "company": "BRHAS",
-      "division": "Shop",
-      "yard": "Midland",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 35,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Bloodborne Pathogen - Awareness",
-        "HSE - Excavation & Trenching",
-        "HSE - Fall Protection",
-        "HSE - Personal Protective Equipment (PPE)"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1466,6 +1432,22 @@
       "days_since_assignment": 0
     },
     {
+      "employee_name": "Jesus Martinez Gomez",
+      "company": "BRHAS",
+      "division": "Shop",
+      "yard": "Midland",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 37,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Fall Protection",
+        "HSE - Personal Protective Equipment (PPE)"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
       "employee_name": "Anthony Nocedal",
       "company": "BRHAS",
       "division": "Casing",
@@ -1612,21 +1594,6 @@
       "total_assigned": 39,
       "incomplete_training_names": [
         "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Christopher Jacobo II",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Laredo",
-      "percent_complete": 97,
-      "incomplete_count": 1,
-      "complete_count": 38,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Confined Space - Permit Required "
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1818,7 +1785,7 @@
     "Midland": 156,
     "Hobbs": 50,
     "Kilgore": 62,
-    "Laredo": 47,
+    "Laredo": 46,
     "Unassigned": 1,
     "San Angelo": 1
   }

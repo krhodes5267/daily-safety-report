@@ -1,9 +1,9 @@
 {
-  "report_date": "2026-12-17",
-  "generated_at": "2026-12-17 16:26:50",
-  "overall_pct": 93.1,
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18 16:12:32",
+  "overall_pct": 93.2,
   "total_employees": 1069,
-  "compliant_count": 995,
+  "compliant_count": 996,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
@@ -18,8 +18,8 @@
     },
     "Transcend": {
       "total": 104,
-      "compliant": 96,
-      "pct": 92.3
+      "compliant": 97,
+      "pct": 93.3
     },
     "Permian": {
       "total": 168,
@@ -212,8 +212,8 @@
     "Transcend": {
       "Midland": {
         "total": 104,
-        "compliant": 96,
-        "pct": 92.3
+        "compliant": 97,
+        "pct": 93.3
       }
     },
     "Permian": {
@@ -435,8 +435,8 @@
     },
     "Midland": {
       "total": 587,
-      "compliant": 559,
-      "pct": 95.2
+      "compliant": 560,
+      "pct": 95.4
     },
     "Jourdanton": {
       "total": 31,
@@ -945,25 +945,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Gerardo Munoz",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Laredo",
-      "percent_complete": 87,
-      "incomplete_count": 5,
-      "complete_count": 33,
-      "total_assigned": 38,
-      "incomplete_training_names": [
-        "HSE - Hand Protection and Placement",
-        "HSE - Respiratory Protection ",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Ryan Waygood",
       "company": "BRHAS",
       "division": "Rathole",
@@ -1416,22 +1397,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Steven Lewis",
-      "company": "Transcend",
-      "division": "TD Rig 4",
-      "yard": "Midland",
-      "percent_complete": 95,
-      "incomplete_count": 2,
-      "complete_count": 38,
-      "total_assigned": 40,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Jesus Martinez Gomez",
       "company": "BRHAS",
       "division": "Shop",
@@ -1443,6 +1408,22 @@
       "incomplete_training_names": [
         "HSE - Fall Protection",
         "HSE - Personal Protective Equipment (PPE)"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Gerardo Munoz",
+      "company": "BRHAS",
+      "division": "Casing",
+      "yard": "Laredo",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 36,
+      "total_assigned": 38,
+      "incomplete_training_names": [
+        "HSE - Respiratory Protection ",
+        "HSE - Stop Work Authority"
       ],
       "status": "In Progress",
       "days_since_assignment": 0

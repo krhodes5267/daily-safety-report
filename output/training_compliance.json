@@ -1,15 +1,15 @@
 {
-  "report_date": "2026-12-18",
-  "generated_at": "2026-12-18 16:12:32",
-  "overall_pct": 93.2,
+  "report_date": "2026-12-19",
+  "generated_at": "2026-12-19 15:28:43",
+  "overall_pct": 93.4,
   "total_employees": 1069,
-  "compliant_count": 996,
+  "compliant_count": 998,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
       "total": 717,
-      "compliant": 667,
-      "pct": 93.0
+      "compliant": 668,
+      "pct": 93.2
     },
     "BTI": {
       "total": 53,
@@ -18,8 +18,8 @@
     },
     "Transcend": {
       "total": 104,
-      "compliant": 97,
-      "pct": 93.3
+      "compliant": 98,
+      "pct": 94.2
     },
     "Permian": {
       "total": 168,
@@ -40,8 +40,8 @@
     },
     "Casing": {
       "total": 377,
-      "compliant": 357,
-      "pct": 94.7
+      "compliant": 358,
+      "pct": 95.0
     },
     "Construction": {
       "total": 10,
@@ -117,8 +117,8 @@
     },
     "Laredo": {
       "total": 46,
-      "compliant": 42,
-      "pct": 91.3
+      "compliant": 43,
+      "pct": 93.5
     }
   },
   "by_company_location": {
@@ -165,8 +165,8 @@
       },
       "Laredo": {
         "total": 46,
-        "compliant": 42,
-        "pct": 91.3
+        "compliant": 43,
+        "pct": 93.5
       },
       "North Dakota": {
         "total": 6,
@@ -212,8 +212,8 @@
     "Transcend": {
       "Midland": {
         "total": 104,
-        "compliant": 97,
-        "pct": 93.3
+        "compliant": 98,
+        "pct": 94.2
       }
     },
     "Permian": {
@@ -284,8 +284,8 @@
       },
       "Laredo": {
         "total": 46,
-        "compliant": 42,
-        "pct": 91.3
+        "compliant": 43,
+        "pct": 93.5
       },
       "Unassigned": {
         "total": 1,
@@ -435,8 +435,8 @@
     },
     "Midland": {
       "total": 587,
-      "compliant": 560,
-      "pct": 95.4
+      "compliant": 561,
+      "pct": 95.6
     },
     "Jourdanton": {
       "total": 31,
@@ -470,8 +470,8 @@
     },
     "Laredo": {
       "total": 46,
-      "compliant": 42,
-      "pct": 91.3
+      "compliant": 43,
+      "pct": 93.5
     },
     "North Dakota": {
       "total": 6,
@@ -515,24 +515,6 @@
     }
   },
   "non_compliant_employees": [
-    {
-      "employee_name": "Luis Cortez",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Laredo",
-      "percent_complete": 0,
-      "incomplete_count": 4,
-      "complete_count": 0,
-      "total_assigned": 4,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
     {
       "employee_name": "Freddy Solis",
       "company": "BRHAS",
@@ -1108,24 +1090,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Matthew Martinez",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Jourdanton",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 35,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Marshall Navarrette",
       "company": "BRHAS",
       "division": "Anchors",
@@ -1408,6 +1372,22 @@
       "incomplete_training_names": [
         "HSE - Fall Protection",
         "HSE - Personal Protective Equipment (PPE)"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
+      "employee_name": "Matthew Martinez",
+      "company": "BRHAS",
+      "division": "Casing",
+      "yard": "Jourdanton",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 37,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Job Safety and Environmental Analysis",
+        "HSE - Order & Housekeeping"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1710,21 +1690,6 @@
       "total_assigned": 40,
       "incomplete_training_names": [
         "HSE - Respiratory Protection "
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Rex Harris",
-      "company": "Transcend",
-      "division": "Drilling",
-      "yard": "Midland",
-      "percent_complete": 98,
-      "incomplete_count": 1,
-      "complete_count": 39,
-      "total_assigned": 40,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management"
       ],
       "status": "In Progress",
       "days_since_assignment": 0

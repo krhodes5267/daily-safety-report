@@ -1,82 +1,94 @@
 {
-  "report_date": "2026-12-19",
-  "generated_at": "2026-12-20 15:38:40",
+  "report_date": "2026-12-20",
+  "generated_at": "2026-12-21 19:45:07",
   "observations": {
-    "total": 6,
+    "total": 5,
     "by_type": {
-      "At-Risk Condition": 2,
-      "Recognition": 3,
-      "Suggestion": 1
+      "At-Risk Condition": 1,
+      "Recognition": 2,
+      "Equipment": 1,
+      "At-Risk Behavior": 1
     },
     "details": [
       {
-        "report_number": "96939857",
-        "date": "2026-12-19 18:05:06",
-        "observer": "Sergio Garcia",
+        "report_number": "96972956",
+        "date": "2026-12-20 23:01:42",
+        "observer": "Noe Roman",
         "type": "At-Risk Condition",
-        "description": "Una persona se   resvalo  en el piso el piso estava resvaloso",
-        "location": "Cavtus  244",
+        "description": "Tener precaucion cuando la Paipa esta tirando hacia abajo, Paipa pesada, poner seccion",
+        "location": "Marques tx ",
         "service_line": "Casing"
       },
       {
-        "report_number": "96938895",
-        "date": "2026-12-19 17:37:47",
-        "observer": "Michael Mcdaniel",
-        "type": "At-Risk Condition",
-        "description": "Leaking hoses ",
-        "location": "",
-        "service_line": "Drilling - Rig 16"
-      },
-      {
-        "report_number": "96921805",
-        "date": "2026-12-19 07:33:47",
-        "observer": "Conrad Owen",
+        "report_number": "96956302",
+        "date": "2026-12-20 09:51:32",
+        "observer": "Raul Enriquez",
         "type": "Recognition",
-        "description": "Hand wasnt wearing face shield while pressure washing",
-        "location": "",
-        "service_line": "Drilling - Rig 20"
-      },
-      {
-        "report_number": "96916420",
-        "date": "2026-12-19 05:49:15",
-        "observer": "Leroy Roach",
-        "type": "Recognition",
-        "description": "Ray Ramos crew did a excellent job with great communication skills and customer satisfaction ",
-        "location": "Ranger pu 1448",
+        "description": "Crew following safety protocols as required",
+        "location": "Patterson 557",
         "service_line": "Casing"
       },
       {
-        "report_number": "96913198",
-        "date": "2026-12-19 03:53:58",
+        "report_number": "96946945",
+        "date": "2026-12-20 04:57:52",
         "observer": "Roger Gray",
         "type": "Recognition",
-        "description": "Jonah Boland discovered a leak on the hydralic line during rig crew debriefing and safety meeting",
-        "location": "Ranger 7303",
+        "description": "Job went very successful and efficient.  Jsa reviwed?,sops, roles and responsibilities assigned and mitigated. Hazards identified and controle with safety procedures. Teamwork was achieved between rig crew and csg crew. Great job",
+        "location": "Patterson 803",
         "service_line": "Casing"
       },
       {
-        "report_number": "96912099",
-        "date": "2026-12-19 01:22:21",
-        "observer": "Joao Demenjon",
-        "type": "Suggestion",
-        "description": "Connections were 40k torque. That and running the slips caused the unit to get hot and not be able to reach torque. \n\n",
-        "location": "Run 10k 7 7/8",
+        "report_number": "96956301",
+        "date": "2026-12-20 10:03:45",
+        "observer": "Raul Enriquez",
+        "type": "Equipment",
+        "description": "Power tongs were leaking hydraulic fluid",
+        "location": "Patterson 557",
         "service_line": "Casing"
+      },
+      {
+        "report_number": "96953277",
+        "date": "2026-12-20 08:06:42",
+        "observer": "Jayton Rankin",
+        "type": "At-Risk Behavior",
+        "description": "Truck driver not wearing hard hat ",
+        "location": "Penasco",
+        "service_line": "Drilling - Rig 16"
       }
     ]
   },
   "near_misses": [],
-  "incidents": [],
+  "incidents": [
+    {
+      "report_number": "96961506",
+      "date": "2026-12-20 14:22:27",
+      "type": "Personal Illness",
+      "employee": "",
+      "description": "While running casing on Akita 524 for OXY, employee Stanley Chirchir reported feeling ill and was unable to continue working. He was evaluated by Xstreme MD and referred to the Midland Memorial Hospital emergency department, where he was diagnosed with lightheadedness and discharged. Xstreme MD documented the condition as personal. He is excused from work through December 21, 2026, and may not return until his primary care provider clears him.\n\n",
+      "location": "Akita 524",
+      "service_line": "Casing"
+    }
+  ],
   "assessments": {
-    "total": 61,
+    "total": 41,
     "findings": 0,
     "by_assessor": {},
     "details": [
       {
         "form_name": "CSG - Safety Casing Field Assessment",
         "form_id": 381707,
-        "count": 0,
-        "rows": []
+        "count": 1,
+        "rows": [
+          {
+            "assessor": "Raul Enriquez",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96956304",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96956304",
+            "issue": "None noted",
+            "service_line": ""
+          }
+        ]
       },
       {
         "form_name": "Vehicle Inspection Checklist",
@@ -123,230 +135,23 @@
       {
         "form_name": "CSG - Pre/Post Trip Inspection",
         "form_id": 229645,
-        "count": 61,
+        "count": 40,
         "rows": [
           {
-            "assessor": "Sergio Garcia",
+            "assessor": "Ruben Lopez",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96944211",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96944211",
+            "form_id": "96973711",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96973711",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Sergio Ocampo",
+            "assessor": "Carlos Cerda villela",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96944165",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96944165",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Sergio Garcia",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96943903",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96943903",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Victorino Ruiz Jr",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96942568",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96942568",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Leon",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96942354",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96942354",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Espinoza",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96942312",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96942312",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Ismael Lopez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96941950",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96941950",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Rafael Munoz",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96941299",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96941299",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Espinoza",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96941185",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96941185",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Ernest Nicely",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96940879",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96940879",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Lupe Luna",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96938998",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96938998",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Vargas",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96938360",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96938360",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Sellers",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96935379",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96935379",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Bowling",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96934849",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96934849",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Javier Gonzales",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96933682",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96933682",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Johnny Duncan",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96933164",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96933164",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Isidro Marquez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96933065",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96933065",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Mauro Solis Jr",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96929325",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96929325",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Derick Johnson",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96929253",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96929253",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Coy Fisher",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96929212",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96929212",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Bowling",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96929062",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96929062",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Apolonio Alcocer",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96928562",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96928562",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Sellers",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96926822",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96926822",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Ernesto Rios",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96926654",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96926654",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Roger Gray",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96926122",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96926122",
+            "form_id": "96973517",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96973517",
             "issue": "None noted",
             "service_line": "Casing"
           },
@@ -354,44 +159,17 @@
             "assessor": "Jose Zavala",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96925982",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925982",
+            "form_id": "96972891",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96972891",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Luis Valdes",
+            "assessor": "William Shelton",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96925945",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925945",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Gabriel Cortez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96925808",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925808",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Steven Rollins",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96925705",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925705",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Vargas",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96925218",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925218",
+            "form_id": "96972551",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96972551",
             "issue": "None noted",
             "service_line": "Casing"
           },
@@ -399,188 +177,17 @@
             "assessor": "Apolonio Alcocer",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96925141",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96925141",
+            "form_id": "96972187",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96972187",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Noe Roman",
+            "assessor": "Shawn Loving",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96924935",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96924935",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Billy Mathis Jr",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96924764",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96924764",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Thomas Moctezuma",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96924061",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96924061",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Herold",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923883",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923883",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Martin Hernandez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923703",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923703",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Martin Hernandez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923675",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923675",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Vargas",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923569",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923569",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Espinoza",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923141",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923141",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Juan Espinoza",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96923110",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96923110",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Ricardo Barrera",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96922261",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96922261",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Leo Sevilla-Ocampo",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96922254",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96922254",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Noe Roman",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96920879",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96920879",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "James Bowling",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96920476",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96920476",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Gabriel Cortez",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96920301",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96920301",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Lupe Luna",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96919640",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96919640",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Lupe Luna",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96919604",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96919604",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Anthony Ellis",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96918266",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96918266",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Hector Cruz",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96917994",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96917994",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Noe Roman",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96917274",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96917274",
-            "issue": "None noted",
-            "service_line": "Casing"
-          },
-          {
-            "assessor": "Jose Zavala",
-            "location": "Unknown",
-            "customer": "",
-            "form_id": "96917097",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96917097",
+            "form_id": "96971816",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96971816",
             "issue": "None noted",
             "service_line": "Casing"
           },
@@ -588,35 +195,125 @@
             "assessor": "Arturo Cerda",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96916915",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96916915",
+            "form_id": "96970757",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96970757",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Ernest Nicely",
+            "assessor": "Apolonio Alcocer",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96916083",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96916083",
+            "form_id": "96970695",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96970695",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Ernest Nicely",
+            "assessor": "Thomas Moctezuma",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96914303",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96914303",
+            "form_id": "96969634",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96969634",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Roger Gray",
+            "assessor": "Noe Roman",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96913145",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96913145",
+            "form_id": "96969483",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96969483",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Noe Roman",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96968957",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96968957",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Laredo Dispatch",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96968835",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96968835",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Jose Perez Jr",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96967175",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96967175",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Johnny Duncan",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96966106",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96966106",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Johnny Duncan",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96965829",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96965829",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Lupe Luna",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96965686",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96965686",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Shawn Loving",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96965069",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96965069",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "James Bowling",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96964652",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96964652",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Luis Valdes",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96959501",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96959501",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Juan Vargas",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96959350",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96959350",
             "issue": "None noted",
             "service_line": "Casing"
           },
@@ -624,53 +321,179 @@
             "assessor": "Ismael Lopez",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96912552",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96912552",
+            "form_id": "96957845",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96957845",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Juan Espinoza",
+            "assessor": "Noe Roman",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96912373",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96912373",
+            "form_id": "96956431",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96956431",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Juan Espinoza",
+            "assessor": "Ernesto Rios",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96912288",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96912288",
+            "form_id": "96955843",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96955843",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Joao Demenjon",
+            "assessor": "Noe Roman",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96912104",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96912104",
+            "form_id": "96955064",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96955064",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Apolonio Alcocer",
+            "assessor": "Lupe Luna",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96912051",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96912051",
+            "form_id": "96950550",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96950550",
             "issue": "None noted",
             "service_line": "Casing"
           },
           {
-            "assessor": "Apolonio Alcocer",
+            "assessor": "Anthony Ellis",
             "location": "Unknown",
             "customer": "",
-            "form_id": "96911901",
-            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96911901",
+            "form_id": "96950339",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96950339",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Roger Gray",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96950234",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96950234",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Hector Cruz",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96949351",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96949351",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Gerardo Mendez Garcia",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96948641",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96948641",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Aubrey Morris",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96948080",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96948080",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Coby Cunningham",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96947545",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96947545",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Ismael Lopez",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96946924",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96946924",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Darrel Macks",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96946064",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96946064",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Darrel Macks",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96946059",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96946059",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Ernest Nicely",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96945486",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96945486",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "William Shelton",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96945465",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96945465",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "James Bowling",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96945320",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96945320",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Ismael Lopez",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96944968",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96944968",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "James Bowling",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96944912",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96944912",
+            "issue": "None noted",
+            "service_line": "Casing"
+          },
+          {
+            "assessor": "Ernest Nicely",
+            "location": "Unknown",
+            "customer": "",
+            "form_id": "96944883",
+            "link": "https://brhas-ees.kpaehs.com/forms/responses/view/96944883",
             "issue": "None noted",
             "service_line": "Casing"
           }
@@ -681,10 +504,21 @@
   "assessment_activity": {
     "current_month": "2026-12",
     "current_year": 2026,
-    "total_all_time": 2693,
-    "total_mtd": 1068,
-    "total_ytd": 1875,
+    "total_all_time": 2702,
+    "total_mtd": 1077,
+    "total_ytd": 1884,
     "mtd_by_assessor": {
+      "Raul Enriquez": {
+        "count": 13,
+        "yards": [
+          "0",
+          "Hobbs"
+        ],
+        "forms": [
+          "CSG - Safety Casing Field Assessment",
+          "Vehicle Inspection Checklist"
+        ]
+      },
       "Joseph Speyrer": {
         "count": 5,
         "yards": [
@@ -705,19 +539,10 @@
         ]
       },
       "David Cordova": {
-        "count": 6,
+        "count": 13,
         "yards": [
+          "1",
           "Bryan"
-        ],
-        "forms": [
-          "CSG - Safety Casing Field Assessment"
-        ]
-      },
-      "Raul Enriquez": {
-        "count": 12,
-        "yards": [
-          "0",
-          "Hobbs"
         ],
         "forms": [
           "CSG - Safety Casing Field Assessment",
@@ -772,7 +597,7 @@
         ]
       },
       "Sean Fry": {
-        "count": 12,
+        "count": 13,
         "yards": [
           "Unknown"
         ],
@@ -780,8 +605,80 @@
           "RH - Rathole Field Assessment"
         ]
       },
+      "Billy Mathis Jr": {
+        "count": 4,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Zavala": {
+        "count": 33,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Darren Prosise": {
+        "count": 2,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Sergio Ocampo": {
+        "count": 15,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Gabriel Cortez": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Michael Guillen": {
+        "count": 1,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Garcia": {
+        "count": 1,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Steven Rollins": {
+        "count": 12,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
       "Noe Roman": {
-        "count": 18,
+        "count": 22,
         "yards": [
           "Unknown"
         ],
@@ -789,8 +686,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Lupe Luna": {
-        "count": 19,
+      "Juan Espinoza": {
+        "count": 45,
         "yards": [
           "Unknown"
         ],
@@ -798,8 +695,17 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Anthony Ellis": {
-        "count": 11,
+      "Salvador Ramos": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Sellers": {
+        "count": 15,
         "yards": [
           "Unknown"
         ],
@@ -808,7 +714,79 @@
         ]
       },
       "Roger Gray": {
-        "count": 13,
+        "count": 12,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Patino": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Leopoldo Guerrero": {
+        "count": 9,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Hurbano Lopez": {
+        "count": 15,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Cesar Herrera Garcia": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Bowling": {
+        "count": 42,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Martin Hernandez": {
+        "count": 14,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Carlos Delgadillo": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Anthony Ellis": {
+        "count": 12,
         "yards": [
           "Unknown"
         ],
@@ -825,8 +803,197 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
+      "Thomas Moctezuma": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Johnny Duncan": {
+        "count": 35,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Herold": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Victorino Ruiz Jr": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Rafael Munoz": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Laredo Dispatch": {
+        "count": 20,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Lupe Luna": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
       "Gerardo Mendez Garcia": {
+        "count": 11,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Lee Jr": {
         "count": 10,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Juan Vargas": {
+        "count": 16,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Edgar Velasquez": {
+        "count": 2,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Juan Ruiz": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ruben Lopez": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Carlos Cerda villela": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "William Shelton": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Apolonio Alcocer": {
+        "count": 17,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Shawn Loving": {
+        "count": 4,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Arturo Cerda": {
+        "count": 8,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Perez Jr": {
+        "count": 3,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Luis Valdes": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ismael Lopez": {
+        "count": 20,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ernesto Rios": {
+        "count": 22,
         "yards": [
           "Unknown"
         ],
@@ -844,16 +1011,7 @@
         ]
       },
       "Coby Cunningham": {
-        "count": 9,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Ismael Lopez": {
-        "count": 20,
+        "count": 8,
         "yards": [
           "Unknown"
         ],
@@ -862,7 +1020,7 @@
         ]
       },
       "Darrel Macks": {
-        "count": 24,
+        "count": 21,
         "yards": [
           "Unknown"
         ],
@@ -879,43 +1037,7 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "William Shelton": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Bowling": {
-        "count": 43,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Sergio Garcia": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Sergio Ocampo": {
-        "count": 14,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Victorino Ruiz Jr": {
         "count": 5,
         "yards": [
           "Unknown"
@@ -933,53 +1055,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Juan Espinoza": {
-        "count": 41,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Rafael Munoz": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Juan Vargas": {
-        "count": 14,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Sellers": {
-        "count": 17,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Javier Gonzales": {
         "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Johnny Duncan": {
-        "count": 34,
         "yards": [
           "Unknown"
         ],
@@ -997,7 +1074,7 @@
         ]
       },
       "Mauro Solis Jr": {
-        "count": 4,
+        "count": 3,
         "yards": [
           "Unknown"
         ],
@@ -1023,96 +1100,6 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Apolonio Alcocer": {
-        "count": 15,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Ernesto Rios": {
-        "count": 22,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Jose Zavala": {
-        "count": 31,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Luis Valdes": {
-        "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Gabriel Cortez": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Steven Rollins": {
-        "count": 12,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Billy Mathis Jr": {
-        "count": 3,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Thomas Moctezuma": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Herold": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Martin Hernandez": {
-        "count": 12,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Ricardo Barrera": {
         "count": 4,
         "yards": [
@@ -1123,15 +1110,6 @@
         ]
       },
       "Leo Sevilla-Ocampo": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Arturo Cerda": {
         "count": 7,
         "yards": [
           "Unknown"
@@ -1159,7 +1137,7 @@
         ]
       },
       "Raymundo Ramos": {
-        "count": 10,
+        "count": 9,
         "yards": [
           "Unknown"
         ],
@@ -1168,7 +1146,7 @@
         ]
       },
       "Brandt McLendon": {
-        "count": 111,
+        "count": 99,
         "yards": [
           "Unknown"
         ],
@@ -1186,16 +1164,7 @@
         ]
       },
       "Israel Valle": {
-        "count": 11,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Jose Patino": {
-        "count": 21,
+        "count": 10,
         "yards": [
           "Unknown"
         ],
@@ -1212,62 +1181,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Laredo Dispatch": {
-        "count": 18,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Hurbano Lopez": {
-        "count": 17,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Lee Jr": {
-        "count": 10,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Juan Ruiz": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Carlos Perez": {
         "count": 3,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Carlos Delgadillo": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Cesar Herrera Garcia": {
-        "count": 20,
         "yards": [
           "Unknown"
         ],
@@ -1302,15 +1217,6 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Carlos Cerda villela": {
-        "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Anthony Trevino": {
         "count": 6,
         "yards": [
@@ -1330,16 +1236,7 @@
         ]
       },
       "Robert Portzer": {
-        "count": 8,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Salvador Ramos": {
-        "count": 4,
+        "count": 7,
         "yards": [
           "Unknown"
         ],
@@ -1348,7 +1245,7 @@
         ]
       },
       "Rene Rubio": {
-        "count": 32,
+        "count": 28,
         "yards": [
           "Unknown"
         ],
@@ -1366,7 +1263,7 @@
         ]
       },
       "Juan Gonzalez": {
-        "count": 4,
+        "count": 3,
         "yards": [
           "Unknown"
         ],
@@ -1384,7 +1281,7 @@
         ]
       },
       "Luis Ocampo": {
-        "count": 15,
+        "count": 13,
         "yards": [
           "Unknown"
         ],
@@ -1401,26 +1298,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Ruben Lopez": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Miguel Macias": {
         "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Leopoldo Guerrero": {
-        "count": 8,
         "yards": [
           "Unknown"
         ],
@@ -1447,7 +1326,7 @@
         ]
       },
       "Monroe Watkins": {
-        "count": 9,
+        "count": 7,
         "yards": [
           "Unknown"
         ],
@@ -1465,15 +1344,6 @@
         ]
       },
       "Edwin Grijalva": {
-        "count": 1,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Darren Prosise": {
         "count": 1,
         "yards": [
           "Unknown"
@@ -1537,7 +1407,7 @@
         ]
       },
       "Victor Rojas": {
-        "count": 5,
+        "count": 4,
         "yards": [
           "Unknown"
         ],
@@ -1600,7 +1470,7 @@
         ]
       },
       "James Stone": {
-        "count": 16,
+        "count": 13,
         "yards": [
           "Unknown"
         ],
@@ -1617,34 +1487,7 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Jose Perez Jr": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Jose Garcia III": {
-        "count": 1,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Shawn Loving": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Edgar Velasquez": {
         "count": 1,
         "yards": [
           "Unknown"
@@ -1663,16 +1506,7 @@
         ]
       },
       "Jose Flores Rocha": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Michael Portzer": {
-        "count": 2,
+        "count": 1,
         "yards": [
           "Unknown"
         ],
@@ -1682,6 +1516,20 @@
       }
     },
     "ytd_by_assessor": {
+      "Raul Enriquez": {
+        "count": 103,
+        "yards": [
+          "0",
+          "1",
+          "Hobbs",
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Safety Casing Field Assessment",
+          "HSE - Workplace Inspection Checklist",
+          "Vehicle Inspection Checklist"
+        ]
+      },
       "Joseph Speyrer": {
         "count": 58,
         "yards": [
@@ -1709,25 +1557,11 @@
         ]
       },
       "David Cordova": {
-        "count": 126,
+        "count": 133,
         "yards": [
           "0",
           "1",
           "Bryan",
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Safety Casing Field Assessment",
-          "HSE - Workplace Inspection Checklist",
-          "Vehicle Inspection Checklist"
-        ]
-      },
-      "Raul Enriquez": {
-        "count": 102,
-        "yards": [
-          "0",
-          "1",
-          "Hobbs",
           "Unknown"
         ],
         "forms": [
@@ -1858,7 +1692,7 @@
         ]
       },
       "Sean Fry": {
-        "count": 106,
+        "count": 107,
         "yards": [
           "Unknown"
         ],
@@ -1867,8 +1701,80 @@
           "RH - Rathole Field Assessment"
         ]
       },
+      "Billy Mathis Jr": {
+        "count": 4,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Zavala": {
+        "count": 33,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Darren Prosise": {
+        "count": 2,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Sergio Ocampo": {
+        "count": 15,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Gabriel Cortez": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Michael Guillen": {
+        "count": 1,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Garcia": {
+        "count": 1,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Steven Rollins": {
+        "count": 12,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
       "Noe Roman": {
-        "count": 18,
+        "count": 22,
         "yards": [
           "Unknown"
         ],
@@ -1876,8 +1782,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Lupe Luna": {
-        "count": 19,
+      "Juan Espinoza": {
+        "count": 45,
         "yards": [
           "Unknown"
         ],
@@ -1885,8 +1791,17 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Anthony Ellis": {
-        "count": 11,
+      "Salvador Ramos": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Sellers": {
+        "count": 15,
         "yards": [
           "Unknown"
         ],
@@ -1895,7 +1810,79 @@
         ]
       },
       "Roger Gray": {
-        "count": 13,
+        "count": 12,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Patino": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Leopoldo Guerrero": {
+        "count": 9,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Hurbano Lopez": {
+        "count": 15,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Cesar Herrera Garcia": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Bowling": {
+        "count": 42,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Martin Hernandez": {
+        "count": 14,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Carlos Delgadillo": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Anthony Ellis": {
+        "count": 12,
         "yards": [
           "Unknown"
         ],
@@ -1912,8 +1899,197 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
+      "Thomas Moctezuma": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Johnny Duncan": {
+        "count": 35,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Herold": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Victorino Ruiz Jr": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Rafael Munoz": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Laredo Dispatch": {
+        "count": 20,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Lupe Luna": {
+        "count": 21,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
       "Gerardo Mendez Garcia": {
+        "count": 11,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "James Lee Jr": {
         "count": 10,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Juan Vargas": {
+        "count": 16,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Edgar Velasquez": {
+        "count": 2,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Juan Ruiz": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ruben Lopez": {
+        "count": 7,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Carlos Cerda villela": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "William Shelton": {
+        "count": 5,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Apolonio Alcocer": {
+        "count": 17,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Shawn Loving": {
+        "count": 4,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Arturo Cerda": {
+        "count": 8,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Jose Perez Jr": {
+        "count": 3,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Luis Valdes": {
+        "count": 6,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ismael Lopez": {
+        "count": 20,
+        "yards": [
+          "Unknown"
+        ],
+        "forms": [
+          "CSG - Pre/Post Trip Inspection"
+        ]
+      },
+      "Ernesto Rios": {
+        "count": 22,
         "yards": [
           "Unknown"
         ],
@@ -1931,16 +2107,7 @@
         ]
       },
       "Coby Cunningham": {
-        "count": 9,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Ismael Lopez": {
-        "count": 20,
+        "count": 8,
         "yards": [
           "Unknown"
         ],
@@ -1949,7 +2116,7 @@
         ]
       },
       "Darrel Macks": {
-        "count": 24,
+        "count": 21,
         "yards": [
           "Unknown"
         ],
@@ -1966,43 +2133,7 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "William Shelton": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Bowling": {
-        "count": 43,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Sergio Garcia": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Sergio Ocampo": {
-        "count": 14,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Victorino Ruiz Jr": {
         "count": 5,
         "yards": [
           "Unknown"
@@ -2020,53 +2151,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Juan Espinoza": {
-        "count": 41,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Rafael Munoz": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Juan Vargas": {
-        "count": 14,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Sellers": {
-        "count": 17,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Javier Gonzales": {
         "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Johnny Duncan": {
-        "count": 34,
         "yards": [
           "Unknown"
         ],
@@ -2084,7 +2170,7 @@
         ]
       },
       "Mauro Solis Jr": {
-        "count": 4,
+        "count": 3,
         "yards": [
           "Unknown"
         ],
@@ -2110,96 +2196,6 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Apolonio Alcocer": {
-        "count": 15,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Ernesto Rios": {
-        "count": 22,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Jose Zavala": {
-        "count": 31,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Luis Valdes": {
-        "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Gabriel Cortez": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Steven Rollins": {
-        "count": 12,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Billy Mathis Jr": {
-        "count": 3,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Thomas Moctezuma": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Herold": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Martin Hernandez": {
-        "count": 12,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Ricardo Barrera": {
         "count": 4,
         "yards": [
@@ -2210,15 +2206,6 @@
         ]
       },
       "Leo Sevilla-Ocampo": {
-        "count": 7,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Arturo Cerda": {
         "count": 7,
         "yards": [
           "Unknown"
@@ -2246,7 +2233,7 @@
         ]
       },
       "Raymundo Ramos": {
-        "count": 10,
+        "count": 9,
         "yards": [
           "Unknown"
         ],
@@ -2255,7 +2242,7 @@
         ]
       },
       "Brandt McLendon": {
-        "count": 111,
+        "count": 99,
         "yards": [
           "Unknown"
         ],
@@ -2273,16 +2260,7 @@
         ]
       },
       "Israel Valle": {
-        "count": 11,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Jose Patino": {
-        "count": 21,
+        "count": 10,
         "yards": [
           "Unknown"
         ],
@@ -2299,62 +2277,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Laredo Dispatch": {
-        "count": 18,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Hurbano Lopez": {
-        "count": 17,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "James Lee Jr": {
-        "count": 10,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Juan Ruiz": {
-        "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Carlos Perez": {
         "count": 3,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Carlos Delgadillo": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Cesar Herrera Garcia": {
-        "count": 20,
         "yards": [
           "Unknown"
         ],
@@ -2389,15 +2313,6 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Carlos Cerda villela": {
-        "count": 5,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Anthony Trevino": {
         "count": 6,
         "yards": [
@@ -2417,16 +2332,7 @@
         ]
       },
       "Robert Portzer": {
-        "count": 8,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Salvador Ramos": {
-        "count": 4,
+        "count": 7,
         "yards": [
           "Unknown"
         ],
@@ -2435,7 +2341,7 @@
         ]
       },
       "Rene Rubio": {
-        "count": 32,
+        "count": 28,
         "yards": [
           "Unknown"
         ],
@@ -2453,7 +2359,7 @@
         ]
       },
       "Juan Gonzalez": {
-        "count": 4,
+        "count": 3,
         "yards": [
           "Unknown"
         ],
@@ -2471,7 +2377,7 @@
         ]
       },
       "Luis Ocampo": {
-        "count": 15,
+        "count": 13,
         "yards": [
           "Unknown"
         ],
@@ -2488,26 +2394,8 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Ruben Lopez": {
-        "count": 6,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Miguel Macias": {
         "count": 4,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Leopoldo Guerrero": {
-        "count": 8,
         "yards": [
           "Unknown"
         ],
@@ -2534,7 +2422,7 @@
         ]
       },
       "Monroe Watkins": {
-        "count": 9,
+        "count": 7,
         "yards": [
           "Unknown"
         ],
@@ -2552,15 +2440,6 @@
         ]
       },
       "Edwin Grijalva": {
-        "count": 1,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Darren Prosise": {
         "count": 1,
         "yards": [
           "Unknown"
@@ -2624,7 +2503,7 @@
         ]
       },
       "Victor Rojas": {
-        "count": 5,
+        "count": 4,
         "yards": [
           "Unknown"
         ],
@@ -2687,7 +2566,7 @@
         ]
       },
       "James Stone": {
-        "count": 16,
+        "count": 13,
         "yards": [
           "Unknown"
         ],
@@ -2704,34 +2583,7 @@
           "CSG - Pre/Post Trip Inspection"
         ]
       },
-      "Jose Perez Jr": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
       "Jose Garcia III": {
-        "count": 1,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Shawn Loving": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Edgar Velasquez": {
         "count": 1,
         "yards": [
           "Unknown"
@@ -2750,16 +2602,7 @@
         ]
       },
       "Jose Flores Rocha": {
-        "count": 2,
-        "yards": [
-          "Unknown"
-        ],
-        "forms": [
-          "CSG - Pre/Post Trip Inspection"
-        ]
-      },
-      "Michael Portzer": {
-        "count": 2,
+        "count": 1,
         "yards": [
           "Unknown"
         ],
@@ -2787,24 +2630,24 @@
       }
     },
     "mtd_by_form": {
-      "CSG - Safety Casing Field Assessment": 25,
-      "Vehicle Inspection Checklist": 22,
+      "CSG - Safety Casing Field Assessment": 26,
+      "Vehicle Inspection Checklist": 29,
       "TD - Rig Inspection": 1,
       "WS - Poly Pipe Field Assessment": 6,
       "WS - Pit Lining Field Assessment": 3,
-      "RH - Rathole Field Assessment": 12,
+      "RH - Rathole Field Assessment": 13,
       "CSG - Pre/Post Trip Inspection": 999
     },
     "mtd_by_yard": {
+      "Hobbs": 5,
       "Laredo": 3,
       "Midland": 7,
       "Jourdanton": 2,
       "Bryan": 6,
-      "Hobbs": 4,
       "Kilgore": 3,
+      "1": 10,
       "0": 19,
-      "1": 3,
-      "Unknown": 1021
+      "Unknown": 1022
     },
     "by_month": {
       "2025-01": 29,
@@ -2830,26 +2673,26 @@
       "2026-09": 74,
       "2026-10": 100,
       "2026-11": 85,
-      "2026-12": 1068
+      "2026-12": 1077
     },
     "by_form_all": {
-      "CSG - Safety Casing Field Assessment": 635,
-      "Vehicle Inspection Checklist": 473,
+      "CSG - Safety Casing Field Assessment": 636,
+      "Vehicle Inspection Checklist": 480,
       "TD - Rig Inspection": 32,
       "TD - Transcend Field Assessment": 55,
       "WS - Poly Pipe Field Assessment": 111,
       "WS - Pit Lining Field Assessment": 38,
       "Construction - Site Safety Review": 46,
-      "RH - Rathole Field Assessment": 260,
+      "RH - Rathole Field Assessment": 261,
       "CSG - Pre/Post Trip Inspection": 1000,
       "HSE - Workplace Inspection Checklist": 43
     },
     "assessment_analytics": {
       "overall": {
-        "total_ytd": 330,
-        "total_all_time": 529,
+        "total_ytd": 331,
+        "total_all_time": 530,
         "compliance_rate": 93.1,
-        "finding_rate": 27.6,
+        "finding_rate": 27.5,
         "avg_capas": 0.33,
         "avg_notes": 0.55,
         "avg_narrative": 6.3
@@ -3010,14 +2853,27 @@
           "avg_notes": 0.0
         },
         "2026-12": {
-          "count": 25,
-          "compliance_rate": 93.3,
-          "finding_rate": 40.0,
-          "avg_capas": 0.52,
+          "count": 26,
+          "compliance_rate": 93.4,
+          "finding_rate": 38.5,
+          "avg_capas": 0.5,
           "avg_notes": 0.04
         }
       },
       "by_assessor": {
+        "Raul Enriquez": {
+          "count": 42,
+          "compliance_rate": 96.2,
+          "finding_rate": 7.1,
+          "avg_capas": 0.07,
+          "avg_notes": 0.0,
+          "avg_narrative": 4.1,
+          "quality_score": 12,
+          "red_flags": [
+            "17 consecutive assessments with no findings",
+            "0 observation notes across 42 assessments"
+          ]
+        },
         "Joseph Speyrer": {
           "count": 51,
           "compliance_rate": 94.8,
@@ -3053,19 +2909,6 @@
           "quality_score": 41,
           "red_flags": []
         },
-        "Raul Enriquez": {
-          "count": 41,
-          "compliance_rate": 96.1,
-          "finding_rate": 7.3,
-          "avg_capas": 0.07,
-          "avg_notes": 0.0,
-          "avg_narrative": 4.1,
-          "quality_score": 11,
-          "red_flags": [
-            "16 consecutive assessments with no findings",
-            "0 observation notes across 41 assessments"
-          ]
-        },
         "Phillip Bourland": {
           "count": 30,
           "compliance_rate": 92.7,
@@ -3098,7 +2941,7 @@
           "quality_score": 44,
           "red_flags": [
             "25 consecutive assessments with no findings",
-            "0 assessments filed in 2026-12 (20 days in)"
+            "0 assessments filed in 2026-12 (21 days in)"
           ]
         },
         "Michael Hancock": {
@@ -3110,7 +2953,7 @@
           "avg_narrative": 7.8,
           "quality_score": 67,
           "red_flags": [
-            "0 assessments filed in 2026-12 (20 days in)"
+            "0 assessments filed in 2026-12 (21 days in)"
           ]
         },
         "Allen Batts": {
@@ -3124,11 +2967,22 @@
           "red_flags": [
             "0 CAPAs created across 9 assessments",
             "0 observation notes across 9 assessments",
-            "0 assessments filed in 2026-12 (20 days in)"
+            "0 assessments filed in 2026-12 (21 days in)"
           ]
         }
       },
       "by_yard": {
+        "Hobbs": {
+          "count": 51,
+          "compliance_rate": 95.6,
+          "finding_rate": 5.9,
+          "avg_capas": 0.06,
+          "rep": "Batts",
+          "assessors": [
+            "Allen Batts",
+            "Raul Enriquez"
+          ]
+        },
         "Laredo": {
           "count": 35,
           "compliance_rate": 94.9,
@@ -3170,17 +3024,6 @@
           "rep": "",
           "assessors": [
             "David Cordova"
-          ]
-        },
-        "Hobbs": {
-          "count": 50,
-          "compliance_rate": 95.5,
-          "finding_rate": 6.0,
-          "avg_capas": 0.06,
-          "rep": "Batts",
-          "assessors": [
-            "Allen Batts",
-            "Raul Enriquez"
           ]
         },
         "Kilgore": {
@@ -3418,6 +3261,14 @@
       ],
       "red_flags": [
         {
+          "assessor": "Raul Enriquez",
+          "detail": "17 consecutive assessments with no findings"
+        },
+        {
+          "assessor": "Raul Enriquez",
+          "detail": "0 observation notes across 42 assessments"
+        },
+        {
           "assessor": "Joseph Speyrer",
           "detail": "25 consecutive assessments with no findings"
         },
@@ -3430,14 +3281,6 @@
           "detail": "0 observation notes across 17 assessments"
         },
         {
-          "assessor": "Raul Enriquez",
-          "detail": "16 consecutive assessments with no findings"
-        },
-        {
-          "assessor": "Raul Enriquez",
-          "detail": "0 observation notes across 41 assessments"
-        },
-        {
           "assessor": "Phillip Bourland",
           "detail": "11 consecutive assessments with no findings"
         },
@@ -3447,11 +3290,11 @@
         },
         {
           "assessor": "Michael Salazar",
-          "detail": "0 assessments filed in 2026-12 (20 days in)"
+          "detail": "0 assessments filed in 2026-12 (21 days in)"
         },
         {
           "assessor": "Michael Hancock",
-          "detail": "0 assessments filed in 2026-12 (20 days in)"
+          "detail": "0 assessments filed in 2026-12 (21 days in)"
         },
         {
           "assessor": "Allen Batts",
@@ -3463,7 +3306,7 @@
         },
         {
           "assessor": "Allen Batts",
-          "detail": "0 assessments filed in 2026-12 (20 days in)"
+          "detail": "0 assessments filed in 2026-12 (21 days in)"
         }
       ]
     },
@@ -3473,12 +3316,12 @@
         "company": "BRHAS",
         "division": "Rathole",
         "overall": {
-          "total_ytd": 122,
-          "total_all_time": 145,
-          "compliance_rate": 99.1,
-          "finding_rate": 16.4,
+          "total_ytd": 129,
+          "total_all_time": 152,
+          "compliance_rate": 98.9,
+          "finding_rate": 19.4,
           "avg_capas": 0.0,
-          "avg_notes": 0.15
+          "avg_notes": 0.16
         },
         "by_month": {
           "2025-02": {
@@ -3547,12 +3390,23 @@
             "finding_rate": 13.9
           },
           "2026-12": {
-            "count": 8,
-            "compliance_rate": 99.6,
-            "finding_rate": 12.5
+            "count": 15,
+            "compliance_rate": 98.1,
+            "finding_rate": 40.0
           }
         },
         "by_assessor": {
+          "David Cordova": {
+            "count": 68,
+            "compliance_rate": 98.4,
+            "finding_rate": 25.0,
+            "avg_capas": 0.0,
+            "avg_notes": 0.26,
+            "red_flags": [
+              "13 consecutive with no findings",
+              "0 CAPAs across 68 assessments"
+            ]
+          },
           "Raul Enriquez": {
             "count": 57,
             "compliance_rate": 99.5,
@@ -3562,17 +3416,6 @@
             "red_flags": [
               "32 consecutive with no findings",
               "0 CAPAs across 57 assessments"
-            ]
-          },
-          "David Cordova": {
-            "count": 61,
-            "compliance_rate": 98.8,
-            "finding_rate": 19.7,
-            "avg_capas": 0.0,
-            "avg_notes": 0.25,
-            "red_flags": [
-              "13 consecutive with no findings",
-              "0 CAPAs across 61 assessments"
             ]
           },
           "William Dearing II": {
@@ -3594,28 +3437,104 @@
         },
         "red_flags": [
           {
+            "assessor": "David Cordova",
+            "detail": "13 consecutive with no findings"
+          },
+          {
+            "assessor": "David Cordova",
+            "detail": "0 CAPAs across 68 assessments"
+          },
+          {
             "assessor": "Raul Enriquez",
             "detail": "32 consecutive with no findings"
           },
           {
             "assessor": "Raul Enriquez",
             "detail": "0 CAPAs across 57 assessments"
-          },
-          {
-            "assessor": "David Cordova",
-            "detail": "13 consecutive with no findings"
-          },
-          {
-            "assessor": "David Cordova",
-            "detail": "0 CAPAs across 61 assessments"
           }
         ],
         "item_failures": [
           {
+            "item": "Windshield",
+            "fail_count": 7,
+            "inspections": 129,
+            "fail_pct": 5.4,
+            "notes": [
+              {
+                "date": "2026-12-21",
+                "note": "Cracks across windshield"
+              },
+              {
+                "date": "2026-12-21",
+                "note": "Windshield clean and no defects"
+              },
+              {
+                "date": "2026-12-21",
+                "note": "Windshield clean and no defects"
+              },
+              {
+                "date": "2026-11-30",
+                "note": "Crack across window"
+              },
+              {
+                "date": "2026-10-30",
+                "note": "Windshield clean and no defects"
+              }
+            ]
+          },
+          {
+            "item": "Breakaway cable connected",
+            "fail_count": 4,
+            "inspections": 129,
+            "fail_pct": 3.1,
+            "notes": [
+              {
+                "date": "2026-12-21",
+                "note": "Break away cable is connected properly (not tied to safety chains)"
+              },
+              {
+                "date": "2026-09-17",
+                "note": "Break away cable is connected properly (not tied to safety chains)"
+              },
+              {
+                "date": "2026-01-09",
+                "note": "Break away cable is connected properly (not tied to safety chains)"
+              },
+              {
+                "date": "2026-01-08",
+                "note": "Doesn't have a hook on it"
+              }
+            ]
+          },
+          {
+            "item": "Deck boards",
+            "fail_count": 4,
+            "inspections": 129,
+            "fail_pct": 3.1,
+            "notes": [
+              {
+                "date": "2026-12-21",
+                "note": "Deck boards are in good condition"
+              },
+              {
+                "date": "2026-09-23",
+                "note": "Deck boards are in good condition"
+              },
+              {
+                "date": "2026-07-22",
+                "note": "Deck boards are in good condition"
+              },
+              {
+                "date": "2026-01-08",
+                "note": "Trailer is a flat bed ,with broken boards"
+              }
+            ]
+          },
+          {
             "item": "DVIR/Pre-Trip complete",
             "fail_count": 4,
-            "inspections": 122,
-            "fail_pct": 3.3,
+            "inspections": 129,
+            "fail_pct": 3.1,
             "notes": [
               {
                 "date": "2026-12-07",
@@ -3636,73 +3555,25 @@
             ]
           },
           {
-            "item": "Windshield",
-            "fail_count": 4,
-            "inspections": 122,
-            "fail_pct": 3.3,
+            "item": "Tires/tread depth",
+            "fail_count": 2,
+            "inspections": 129,
+            "fail_pct": 1.6,
             "notes": [
               {
-                "date": "2026-11-30",
-                "note": "Crack across window"
+                "date": "2026-12-21",
+                "note": "Tires - minimum tread depth 4/32\" steering - 2/32\" other, properly inflated"
               },
               {
-                "date": "2026-10-30",
-                "note": "Windshield clean and no defects"
-              },
-              {
-                "date": "2026-10-27",
-                "note": "Windshield clean and no defects"
-              },
-              {
-                "date": "2026-09-23",
-                "note": "Windshield clean and no defects"
-              }
-            ]
-          },
-          {
-            "item": "Deck boards",
-            "fail_count": 3,
-            "inspections": 122,
-            "fail_pct": 2.5,
-            "notes": [
-              {
-                "date": "2026-09-23",
-                "note": "Deck boards are in good condition"
-              },
-              {
-                "date": "2026-07-22",
-                "note": "Deck boards are in good condition"
-              },
-              {
-                "date": "2026-01-08",
-                "note": "Trailer is a flat bed ,with broken boards"
-              }
-            ]
-          },
-          {
-            "item": "Breakaway cable connected",
-            "fail_count": 3,
-            "inspections": 122,
-            "fail_pct": 2.5,
-            "notes": [
-              {
-                "date": "2026-09-17",
-                "note": "Break away cable is connected properly (not tied to safety chains)"
-              },
-              {
-                "date": "2026-01-09",
-                "note": "Break away cable is connected properly (not tied to safety chains)"
-              },
-              {
-                "date": "2026-01-08",
-                "note": "Doesn't have a hook on it"
+                "date": "2026-09-25",
+                "note": "Tires - minimum tread depth 4/32\" steering - 2/32\" other, properly inflated"
               }
             ]
           },
           {
             "item": "Housekeeping/secured",
             "fail_count": 2,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 1.6,
             "notes": [
               {
@@ -3718,7 +3589,7 @@
           {
             "item": "Medical card",
             "fail_count": 2,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 1.6,
             "notes": [
               {
@@ -3734,7 +3605,7 @@
           {
             "item": "Wiper/washer fluid",
             "fail_count": 2,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 1.6,
             "notes": [
               {
@@ -3748,9 +3619,21 @@
             ]
           },
           {
+            "item": "Trailer reg/DOT annual",
+            "fail_count": 1,
+            "inspections": 129,
+            "fail_pct": 0.8,
+            "notes": [
+              {
+                "date": "2026-12-21",
+                "note": "Current registration and DOT annual inspection (Trailer)"
+              }
+            ]
+          },
+          {
             "item": "Registration/insurance",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3760,21 +3643,9 @@
             ]
           },
           {
-            "item": "Tires/tread depth",
-            "fail_count": 1,
-            "inspections": 122,
-            "fail_pct": 0.8,
-            "notes": [
-              {
-                "date": "2026-09-25",
-                "note": "Tires - minimum tread depth 4/32\" steering - 2/32\" other, properly inflated"
-              }
-            ]
-          },
-          {
             "item": "Trailer fire extinguisher",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3786,7 +3657,7 @@
           {
             "item": "Breakaway cable condition",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3798,7 +3669,7 @@
           {
             "item": "Unit number on vehicle",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3810,7 +3681,7 @@
           {
             "item": "Logo on vehicle",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3822,7 +3693,7 @@
           {
             "item": "First Aid/BBP/Spill kit",
             "fail_count": 1,
-            "inspections": 122,
+            "inspections": 129,
             "fail_pct": 0.8,
             "notes": [
               {
@@ -3868,6 +3739,11 @@
             "DVIR/Pre-Trip complete": 2
           },
           "2026-12": {
+            "Windshield": 3,
+            "Trailer reg/DOT annual": 1,
+            "Breakaway cable connected": 1,
+            "Deck boards": 1,
+            "Tires/tread depth": 1,
             "DVIR/Pre-Trip complete": 1
           }
         },
@@ -3895,15 +3771,15 @@
           {
             "unit": "64388",
             "driver": "Noe Roman",
-            "inspections": 2,
-            "failures": 2,
+            "inspections": 3,
+            "failures": 3,
             "top_items": [
               {
-                "item": "Registration/insurance",
-                "count": 1
+                "item": "Windshield",
+                "count": 2
               },
               {
-                "item": "Windshield",
+                "item": "Registration/insurance",
                 "count": 1
               }
             ]
@@ -3911,9 +3787,13 @@
           {
             "unit": "2356C",
             "driver": "Ricardo Barrera",
-            "inspections": 5,
-            "failures": 2,
+            "inspections": 6,
+            "failures": 3,
             "top_items": [
+              {
+                "item": "Tires/tread depth",
+                "count": 1
+              },
               {
                 "item": "Wiper/washer fluid",
                 "count": 1
@@ -3921,10 +3801,18 @@
               {
                 "item": "Trailer fire extinguisher",
                 "count": 1
-              },
+              }
+            ]
+          },
+          {
+            "unit": "22110C",
+            "driver": "Noe Roman",
+            "inspections": 4,
+            "failures": 2,
+            "top_items": [
               {
-                "item": "Deck boards",
-                "count": 1
+                "item": "Windshield",
+                "count": 2
               }
             ]
           },
@@ -3984,6 +3872,22 @@
         "trailer_issues": [],
         "driver_issues": [
           {
+            "driver": "Noe Roman",
+            "trucks": [
+              "22110C",
+              "22140C",
+              "64388"
+            ],
+            "inspections": 6,
+            "failures": 3,
+            "top_items": [
+              {
+                "item": "Windshield",
+                "count": 3
+              }
+            ]
+          },
+          {
             "driver": "Brandon Castleman",
             "trucks": [
               "Personal"
@@ -3997,6 +3901,49 @@
               },
               {
                 "item": "Medical card",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "driver": "Sergio Garcia",
+            "trucks": [
+              "2285",
+              "2285C",
+              "5050C",
+              "64388"
+            ],
+            "inspections": 6,
+            "failures": 2,
+            "top_items": [
+              {
+                "item": "Windshield",
+                "count": 1
+              },
+              {
+                "item": "Housekeeping/secured",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "driver": "Ricardo Barrera",
+            "trucks": [
+              "2356C"
+            ],
+            "inspections": 3,
+            "failures": 2,
+            "top_items": [
+              {
+                "item": "Tires/tread depth",
+                "count": 1
+              },
+              {
+                "item": "Unit number on vehicle",
+                "count": 1
+              },
+              {
+                "item": "Logo on vehicle",
                 "count": 1
               }
             ]
@@ -4020,22 +3967,6 @@
               {
                 "item": "Breakaway cable connected",
                 "count": 1
-              }
-            ]
-          },
-          {
-            "driver": "Noe Roman",
-            "trucks": [
-              "22110C",
-              "22140C",
-              "64388"
-            ],
-            "inspections": 5,
-            "failures": 2,
-            "top_items": [
-              {
-                "item": "Windshield",
-                "count": 2
               }
             ]
           },
@@ -6445,10 +6376,10 @@
         "company": "BRHAS",
         "division": "Rathole",
         "overall": {
-          "total_ytd": 119,
-          "total_all_time": 260,
+          "total_ytd": 120,
+          "total_all_time": 261,
           "compliance_rate": 97.8,
-          "finding_rate": 52.9,
+          "finding_rate": 52.5,
           "avg_capas": 0.0,
           "avg_notes": 0.08
         },
@@ -6569,21 +6500,21 @@
             "finding_rate": 20.0
           },
           "2026-12": {
-            "count": 12,
+            "count": 13,
             "compliance_rate": 100.0,
             "finding_rate": 0.0
           }
         },
         "by_assessor": {
           "Sean Fry": {
-            "count": 105,
+            "count": 106,
             "compliance_rate": 98.0,
-            "finding_rate": 50.5,
+            "finding_rate": 50.0,
             "avg_capas": 0.0,
             "avg_notes": 0.01,
             "red_flags": [
               "22 consecutive with no findings",
-              "0 CAPAs across 105 assessments"
+              "0 CAPAs across 106 assessments"
             ]
           },
           "Joseph Speyrer": {
@@ -6614,7 +6545,7 @@
           },
           {
             "assessor": "Sean Fry",
-            "detail": "0 CAPAs across 105 assessments"
+            "detail": "0 CAPAs across 106 assessments"
           },
           {
             "assessor": "Joseph Speyrer",
@@ -6883,6 +6814,15 @@
       }
     },
     "details": [
+      {
+        "date": "2026-12-20",
+        "assessor": "Raul Enriquez",
+        "form_id": 381707,
+        "form_name": "CSG - Safety Casing Field Assessment",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Hobbs"
+      },
       {
         "date": "2026-12-17",
         "assessor": "Joseph Speyrer",
@@ -12597,6 +12537,133 @@
         "company": "BRHAS",
         "division": "Casing",
         "yard": "Bryan"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "driver": "Sergio Garcia",
+        "unit_number": "64388",
+        "make_model": "2017 Chevrolet 2500HD",
+        "item_failures": [
+          {
+            "item": "Windshield",
+            "deficiency": "Windshield clean and no defects",
+            "notes": "Cracks across windshield"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "unit_number": "14155C",
+        "make_model": "2012 Chevrolet Express Van",
+        "item_failures": [
+          {
+            "item": "Windshield",
+            "deficiency": "Windshield clean and no defects",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "driver": "Juan Banuelos Garcia",
+        "unit_number": "5050C",
+        "make_model": "2024 Chevrolet Express van"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "trailer_number": "24313",
+        "trailer_style": "Gooseneck",
+        "item_failures": [
+          {
+            "item": "Trailer reg/DOT annual",
+            "deficiency": "Current registration and DOT annual inspection (Trailer)",
+            "notes": ""
+          },
+          {
+            "item": "Breakaway cable connected",
+            "deficiency": "Break away cable is connected properly (not tied to safety chains)",
+            "notes": ""
+          },
+          {
+            "item": "Deck boards",
+            "deficiency": "Deck boards are in good condition",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "driver": "Ricardo Barrera",
+        "unit_number": "2356C",
+        "make_model": "2022 f250",
+        "item_failures": [
+          {
+            "item": "Tires/tread depth",
+            "deficiency": "Tires - minimum tread depth 4/32\" steering - 2/32\" other, properly inflated",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "driver": "Gabriel Cortez",
+        "unit_number": "2397C",
+        "make_model": "2022 Ford F250"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "David Cordova",
+        "form_id": 152018,
+        "form_name": "Vehicle Inspection Checklist",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "1",
+        "driver": "Noe Roman",
+        "unit_number": "22110C",
+        "make_model": "2013 Chevrolet Express",
+        "item_failures": [
+          {
+            "item": "Windshield",
+            "deficiency": "Windshield clean and no defects",
+            "notes": ""
+          }
+        ]
       },
       {
         "date": "2026-12-18",
@@ -23054,6 +23121,15 @@
         "yard": "Unknown"
       },
       {
+        "date": "2026-12-21",
+        "assessor": "Sean Fry",
+        "form_id": 153181,
+        "form_name": "RH - Rathole Field Assessment",
+        "company": "BRHAS",
+        "division": "Rathole",
+        "yard": "Unknown"
+      },
+      {
         "date": "2026-12-18",
         "assessor": "Sean Fry",
         "form_id": 153181,
@@ -25391,6 +25467,591 @@
         "form_name": "RH - Rathole Field Assessment",
         "company": "BRHAS",
         "division": "Rathole",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Billy Mathis Jr",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Jose Zavala",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Darren Prosise",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Sergio Ocampo",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Gabriel Cortez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Michael Guillen",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Jose Garcia",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Steven Rollins",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Jose Zavala",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Noe Roman",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Espinoza",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Espinoza",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Salvador Ramos",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "James Sellers",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Sergio Ocampo",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Roger Gray",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Jose Patino",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Leopoldo Guerrero",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Hurbano Lopez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Cesar Herrera Garcia",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-18",
+        "assessor": "Cesar Herrera Garcia",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "James Bowling",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Martin Hernandez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Martin Hernandez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Carlos Delgadillo",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Anthony Ellis",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Hector Cruz",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Thomas Moctezuma",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Johnny Duncan",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "James Herold",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Victorino Ruiz Jr",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Rafael Munoz",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Jose Zavala",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Laredo Dispatch",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Espinoza",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Espinoza",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Lupe Luna",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Gerardo Mendez Garcia",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "James Lee Jr",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Vargas",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Edgar Velasquez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-21",
+        "assessor": "Juan Ruiz",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Ruben Lopez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Carlos Cerda villela",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Jose Zavala",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "William Shelton",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Apolonio Alcocer",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Shawn Loving",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Arturo Cerda",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Apolonio Alcocer",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Thomas Moctezuma",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Noe Roman",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Noe Roman",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Laredo Dispatch",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Jose Perez Jr",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Johnny Duncan",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Johnny Duncan",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Lupe Luna",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Shawn Loving",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "James Bowling",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Luis Valdes",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Juan Vargas",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Ismael Lopez",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Noe Roman",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
+        "yard": "Unknown"
+      },
+      {
+        "date": "2026-12-20",
+        "assessor": "Ernesto Rios",
+        "form_id": 229645,
+        "form_name": "CSG - Pre/Post Trip Inspection",
+        "company": "BRHAS",
+        "division": "Casing",
         "yard": "Unknown"
       },
       {
@@ -33802,591 +34463,6 @@
       {
         "date": "2026-12-07",
         "assessor": "Ernesto Rios",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Sellers",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Stone",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "William Shelton",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "William Shelton",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Hector Cruz",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Hurbano Lopez",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Rene Rubio",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Johnny Duncan",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Robert Portzer",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Stone",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Rene Rubio",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Lee Jr",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Bowling",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Roger Gray",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Sellers",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Mauro Solis Jr",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Michael Portzer",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Bowling",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Steven Rollins",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Israel Valle",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Herold",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Rene Rubio",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Ernesto Rios",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Jose Patino",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Sellers",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Monroe Watkins",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Coby Cunningham",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Michael Portzer",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Hurbano Lopez",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-05",
-        "assessor": "Hurbano Lopez",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Cesar Herrera Garcia",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Sergio Garcia",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Monroe Watkins",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Johnny Duncan",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Bowling",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Luis Ocampo",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Darrel Macks",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Roger Gray",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Victor Rojas",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Jose Zavala",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Rene Rubio",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Jose Zavala",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "James Stone",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Darrel Macks",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Darrel Macks",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Sergio Ocampo",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-07",
-        "assessor": "Sergio Garcia",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Jose Flores Rocha",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "William Shelton",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Ismael Lopez",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Luis Ocampo",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Juan Gonzalez",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Raymundo Ramos",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
-        "form_id": 229645,
-        "form_name": "CSG - Pre/Post Trip Inspection",
-        "company": "BRHAS",
-        "division": "Casing",
-        "yard": "Unknown"
-      },
-      {
-        "date": "2026-12-06",
-        "assessor": "Brandt McLendon",
         "form_id": 229645,
         "form_name": "CSG - Pre/Post Trip Inspection",
         "company": "BRHAS",

@@ -1,15 +1,18 @@
 {
-  "report_date": "2026-12-24",
-  "generated_at": "2026-12-25 11:08:33",
-  "total_events": 3,
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-26 10:06:40",
+  "total_events": 6,
   "summary": {
-    "red": 1,
-    "orange": 2,
+    "red": 2,
+    "orange": 4,
     "yellow": 0
   },
-  "repeat_offenders": {},
+  "repeat_offenders": {
+    "Roger Callahan": 4,
+    "Victor Hickey": 2
+  },
   "by_yard": {
-    "Midland": 3
+    "Midland": 6
   },
   "events": [
     {
@@ -19,43 +22,88 @@
       "raw_type": "aggregated_lane_swerving",
       "display_name": "Lane Swerving",
       "tier": "RED",
-      "speed": 66.8,
-      "duration": "1m 27s",
-      "time": "12/24/2026 04:11 AM CT",
-      "location": "32.0314, -102.3979",
+      "speed": 67.3,
+      "duration": "4m 49s",
+      "time": "12/25/2026 04:24 AM CT",
+      "location": "31.7670, -103.4362",
       "yard": "Midland",
       "coaching_status": "coached",
-      "coached_at": "2026-12-24T10:58:16Z"
+      "coached_at": "2026-12-26T00:02:42Z"
     },
     {
-      "driver": "David Smith",
-      "vehicle": "1873C - VOLVO SEMI",
-      "event_type": "unsafe_parking",
-      "raw_type": "unsafe_parking",
-      "display_name": "Unsafe Parking",
+      "driver": "Roger Callahan",
+      "vehicle": "1890C -EXTRA - ROGER CALLAHAN",
+      "event_type": "lane_swerving",
+      "raw_type": "aggregated_lane_swerving",
+      "display_name": "Lane Swerving",
+      "tier": "RED",
+      "speed": 60.0,
+      "duration": "4m 18s",
+      "time": "12/25/2026 03:38 PM CT",
+      "location": "32.5225, -103.6333",
+      "yard": "Midland",
+      "coaching_status": "coached",
+      "coached_at": "2026-12-25T22:02:46Z"
+    },
+    {
+      "driver": "Victor Hickey",
+      "vehicle": "14187C - CDL A DRIVER - VICTOR HICKEY",
+      "event_type": "hard_brake",
+      "raw_type": "hard_brake",
+      "display_name": "Hard Brake",
       "tier": "ORANGE",
-      "speed": 0.5,
-      "duration": "8m 5s",
-      "time": "12/24/2026 03:14 PM CT",
-      "location": "32.0381, -102.3688",
+      "speed": 36.6,
+      "duration": "1s",
+      "time": "12/25/2026 05:56 AM CT",
+      "location": "31.8439, -103.0996",
       "yard": "Midland",
       "coaching_status": "coachable",
       "coached_at": ""
     },
     {
-      "driver": "Sean Sciortino",
-      "vehicle": "14188C -CDL A - DAVID SMITH",
-      "event_type": "unsafe_parking",
-      "raw_type": "unsafe_parking",
-      "display_name": "Unsafe Parking",
+      "driver": "Roger Callahan",
+      "vehicle": "1890C -EXTRA - ROGER CALLAHAN",
+      "event_type": "seat_belt_violation",
+      "raw_type": "seat_belt_violation",
+      "display_name": "Seatbelt Violation",
       "tier": "ORANGE",
-      "speed": 0.5,
-      "duration": "4m 47s",
-      "time": "12/24/2026 07:06 PM CT",
-      "location": "32.0945, -102.1092",
+      "speed": 35.2,
+      "duration": "11s",
+      "time": "12/25/2026 02:32 PM CT",
+      "location": "32.5235, -103.9008",
       "yard": "Midland",
-      "coaching_status": "coachable",
-      "coached_at": ""
+      "coaching_status": "coached",
+      "coached_at": "2026-12-25T20:40:00Z"
+    },
+    {
+      "driver": "Roger Callahan",
+      "vehicle": "1890C -EXTRA - ROGER CALLAHAN",
+      "event_type": "driver_fatigue",
+      "raw_type": "driver_fatigue",
+      "display_name": "Driver Fatigue",
+      "tier": "ORANGE",
+      "speed": 56.8,
+      "duration": "6m 40s",
+      "time": "12/25/2026 02:24 PM CT",
+      "location": "32.5480, -103.7492",
+      "yard": "Midland",
+      "coaching_status": "coached",
+      "coached_at": "2026-12-25T20:42:07Z"
+    },
+    {
+      "driver": "Roger Callahan",
+      "vehicle": "1890C -EXTRA - ROGER CALLAHAN",
+      "event_type": "driver_fatigue",
+      "raw_type": "driver_fatigue",
+      "display_name": "Driver Fatigue",
+      "tier": "ORANGE",
+      "speed": 37.5,
+      "duration": "16m 8s",
+      "time": "12/25/2026 03:22 PM CT",
+      "location": "32.5194, -103.9382",
+      "yard": "Midland",
+      "coaching_status": "coached",
+      "coached_at": "2026-12-25T21:54:40Z"
     }
   ]
 }

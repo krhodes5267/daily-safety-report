@@ -1,15 +1,15 @@
 {
-  "report_date": "2026-12-28",
-  "generated_at": "2026-12-28 20:45:22",
-  "overall_pct": 96.4,
-  "total_employees": 1092,
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29 17:51:28",
+  "overall_pct": 96.5,
+  "total_employees": 1091,
   "compliant_count": 1053,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
-      "total": 737,
+      "total": 736,
       "compliant": 705,
-      "pct": 95.7
+      "pct": 95.8
     },
     "BTI": {
       "total": 53,
@@ -39,8 +39,8 @@
       "pct": 100.0
     },
     "Casing": {
-      "total": 377,
-      "compliant": 362,
+      "total": 376,
+      "compliant": 361,
       "pct": 96.0
     },
     "Construction": {
@@ -80,8 +80,8 @@
     },
     "Rathole": {
       "total": 135,
-      "compliant": 126,
-      "pct": 93.3
+      "compliant": 127,
+      "pct": 94.1
     },
     "Shop": {
       "total": 19,
@@ -96,9 +96,9 @@
       "pct": 100.0
     },
     "Bryan": {
-      "total": 43,
-      "compliant": 35,
-      "pct": 81.4
+      "total": 42,
+      "compliant": 34,
+      "pct": 81.0
     },
     "Kilgore": {
       "total": 62,
@@ -129,9 +129,9 @@
         "pct": 100.0
       },
       "Bryan": {
-        "total": 43,
-        "compliant": 35,
-        "pct": 81.4
+        "total": 42,
+        "compliant": 34,
+        "pct": 81.0
       },
       "Midland": {
         "total": 275,
@@ -195,8 +195,8 @@
       },
       "Unassigned": {
         "total": 6,
-        "compliant": 5,
-        "pct": 83.3
+        "compliant": 6,
+        "pct": 100.0
       },
       "San Angelo": {
         "total": 1,
@@ -258,9 +258,9 @@
     },
     "Casing": {
       "Bryan": {
-        "total": 43,
-        "compliant": 35,
-        "pct": 81.4
+        "total": 42,
+        "compliant": 34,
+        "pct": 81.0
       },
       "Jourdanton": {
         "total": 18,
@@ -367,8 +367,8 @@
       },
       "Unassigned": {
         "total": 5,
-        "compliant": 4,
-        "pct": 80.0
+        "compliant": 5,
+        "pct": 100.0
       },
       "Midland": {
         "total": 14,
@@ -434,9 +434,9 @@
       "pct": 100.0
     },
     "Bryan": {
-      "total": 43,
-      "compliant": 35,
-      "pct": 81.4
+      "total": 42,
+      "compliant": 34,
+      "pct": 81.0
     },
     "Midland": {
       "total": 589,
@@ -505,8 +505,8 @@
     },
     "Unassigned": {
       "total": 12,
-      "compliant": 11,
-      "pct": 91.7
+      "compliant": 12,
+      "pct": 100.0
     },
     "San Angelo": {
       "total": 1,
@@ -582,9 +582,9 @@
       "company": "BRHAS",
       "division": "Casing",
       "yard": "Laredo",
-      "percent_complete": 54,
-      "incomplete_count": 18,
-      "complete_count": 21,
+      "percent_complete": 59,
+      "incomplete_count": 16,
+      "complete_count": 23,
       "total_assigned": 39,
       "incomplete_training_names": [
         "HSE - Emergency Response Plans",
@@ -799,24 +799,6 @@
       "days_since_assignment": 0
     },
     {
-      "employee_name": "Luis Valdes",
-      "company": "BRHAS",
-      "division": "Casing",
-      "yard": "Bryan",
-      "percent_complete": 90,
-      "incomplete_count": 4,
-      "complete_count": 35,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management",
-        "HSE - Job Safety and Environmental Analysis",
-        "HSE - Order & Housekeeping",
-        "HSE - Stop Work Authority"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
       "employee_name": "Kevin Lamae",
       "company": "BRHAS",
       "division": "Casing",
@@ -963,6 +945,22 @@
       "days_since_assignment": 0
     },
     {
+      "employee_name": "Luis Valdes",
+      "company": "BRHAS",
+      "division": "Casing",
+      "yard": "Bryan",
+      "percent_complete": 95,
+      "incomplete_count": 2,
+      "complete_count": 37,
+      "total_assigned": 39,
+      "incomplete_training_names": [
+        "HSE - Cold Weather Management",
+        "HSE - Job Safety and Environmental Analysis"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
+    {
       "employee_name": "Roberto Martinez",
       "company": "BRHAS",
       "division": "Casing",
@@ -973,21 +971,6 @@
       "total_assigned": 27,
       "incomplete_training_names": [
         "CSG - FMS TRAINING"
-      ],
-      "status": "In Progress",
-      "days_since_assignment": 0
-    },
-    {
-      "employee_name": "Jose Chavez",
-      "company": "BRHAS",
-      "division": "Rathole",
-      "yard": "Unassigned",
-      "percent_complete": 97,
-      "incomplete_count": 1,
-      "complete_count": 38,
-      "total_assigned": 39,
-      "incomplete_training_names": [
-        "HSE - Cold Weather Management"
       ],
       "status": "In Progress",
       "days_since_assignment": 0
@@ -1174,7 +1157,7 @@
     }
   ],
   "headcount_by_yard": {
-    "Bryan": 43,
+    "Bryan": 42,
     "Jourdanton": 18,
     "Midland": 155,
     "Hobbs": 49,

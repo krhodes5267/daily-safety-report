@@ -1,15 +1,15 @@
 {
-  "report_date": "2026-12-31",
-  "generated_at": "2026-12-31 17:50:37",
-  "overall_pct": 98.2,
-  "total_employees": 1080,
-  "compliant_count": 1061,
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01 18:03:48",
+  "overall_pct": 98.1,
+  "total_employees": 1079,
+  "compliant_count": 1059,
   "overdue_count": 0,
   "by_company": {
     "BRHAS": {
-      "total": 728,
-      "compliant": 715,
-      "pct": 98.2
+      "total": 727,
+      "compliant": 713,
+      "pct": 98.1
     },
     "BTI": {
       "total": 51,
@@ -39,8 +39,8 @@
       "pct": 100.0
     },
     "Casing": {
-      "total": 370,
-      "compliant": 366,
+      "total": 369,
+      "compliant": 365,
       "pct": 98.9
     },
     "Construction": {
@@ -75,8 +75,8 @@
     },
     "Poly Pipe": {
       "total": 51,
-      "compliant": 50,
-      "pct": 98.0
+      "compliant": 49,
+      "pct": 96.1
     },
     "Rathole": {
       "total": 134,
@@ -101,8 +101,8 @@
       "pct": 100.0
     },
     "Kilgore": {
-      "total": 60,
-      "compliant": 60,
+      "total": 59,
+      "compliant": 59,
       "pct": 100.0
     },
     "Hobbs": {
@@ -135,8 +135,8 @@
       },
       "Midland": {
         "total": 272,
-        "compliant": 270,
-        "pct": 99.3
+        "compliant": 269,
+        "pct": 98.9
       },
       "Jourdanton": {
         "total": 30,
@@ -159,8 +159,8 @@
         "pct": 100.0
       },
       "Kilgore": {
-        "total": 60,
-        "compliant": 60,
+        "total": 59,
+        "compliant": 59,
         "pct": 100.0
       },
       "Laredo": {
@@ -278,8 +278,8 @@
         "pct": 93.9
       },
       "Kilgore": {
-        "total": 60,
-        "compliant": 60,
+        "total": 59,
+        "compliant": 59,
         "pct": 100.0
       },
       "Laredo": {
@@ -401,8 +401,8 @@
     "Poly Pipe": {
       "Midland": {
         "total": 51,
-        "compliant": 50,
-        "pct": 98.0
+        "compliant": 49,
+        "pct": 96.1
       }
     },
     "Drilling Tools": {
@@ -440,8 +440,8 @@
     },
     "Midland": {
       "total": 583,
-      "compliant": 577,
-      "pct": 99.0
+      "compliant": 576,
+      "pct": 98.8
     },
     "Jourdanton": {
       "total": 30,
@@ -469,8 +469,8 @@
       "pct": 100.0
     },
     "Kilgore": {
-      "total": 60,
-      "compliant": 60,
+      "total": 59,
+      "compliant": 59,
       "pct": 100.0
     },
     "Laredo": {
@@ -520,6 +520,21 @@
     }
   },
   "non_compliant_employees": [
+    {
+      "employee_name": "Regina Rodriguez",
+      "company": "BRHAS",
+      "division": "Poly Pipe",
+      "yard": "Midland",
+      "percent_complete": 0,
+      "incomplete_count": 1,
+      "complete_count": 0,
+      "total_assigned": 1,
+      "incomplete_training_names": [
+        "HSE - Hydrogen Sulfide Protection (H2S) - Safety"
+      ],
+      "status": "In Progress",
+      "days_since_assignment": 0
+    },
     {
       "employee_name": "Freddy Solis",
       "company": "BRHAS",
@@ -848,7 +863,7 @@
     "Jourdanton": 18,
     "Midland": 151,
     "Hobbs": 49,
-    "Kilgore": 60,
+    "Kilgore": 59,
     "Laredo": 47,
     "Unassigned": 1,
     "San Angelo": 1,

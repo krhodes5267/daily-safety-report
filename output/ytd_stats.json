@@ -1,13 +1,13 @@
 {
-  "report_date": "2027-01-01",
-  "generated_at": "2027-01-01 18:01:16",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02 16:52:01",
   "ytd_trir": 0.0,
   "ytd_dart": 0.0,
   "ytd_dart_cases": 0,
   "ytd_recordables": 0,
-  "ytd_man_hours": 9159,
-  "days_since_lti": 0,
-  "days_since_recordable": 83,
+  "ytd_man_hours": 18319,
+  "days_since_lti": 1,
+  "days_since_recordable": 84,
   "last_lti_date": null,
   "last_recordable_date": "2026-10-10",
   "by_company": {
@@ -18,10 +18,10 @@
         "Casing": {
           "last_date": "2026-10-10",
           "ytd_count": 0,
-          "days_since": 83
+          "days_since": 84
         }
       },
-      "days_since": 83
+      "days_since": 84
     },
     "Transcend": {
       "last_date": "2026-08-06",
@@ -30,10 +30,10 @@
         "Drilling - Rig 18": {
           "last_date": "2026-08-06",
           "ytd_count": 0,
-          "days_since": 148
+          "days_since": 149
         }
       },
-      "days_since": 148
+      "days_since": 149
     },
     "Permian": {
       "last_date": "2026-06-23",
@@ -42,120 +42,120 @@
         "Rentals": {
           "last_date": "2026-06-23",
           "ytd_count": 0,
-          "days_since": 192
+          "days_since": 193
         }
       },
-      "days_since": 192
+      "days_since": 193
     }
   },
   "stats_by_company": {
     "BRHAS": {
-      "man_hours": 6336,
+      "man_hours": 12672,
       "recordables": 0,
       "trir": 0.0,
       "dart": 0.0,
       "dart_cases": 0,
-      "days_since_recordable": 83,
+      "days_since_recordable": 84,
       "last_recordable_date": "2026-10-10",
-      "days_since_lti": 0,
+      "days_since_lti": 1,
       "last_lti_date": null,
       "by_division": {
-        "Casing": 3609,
-        "Rathole": 1191,
-        "Poly Pipe": 497,
-        "Corporate": 359,
-        "Pit Lining": 176,
-        "Fabrication": 81,
-        "Construction": 92,
-        "Shop": 89,
-        "Anchors": 89,
-        "Fencing": 66,
-        "Environmental": 53,
-        "Drilling Tools": 35
+        "Casing": 7219,
+        "Rathole": 2381,
+        "Poly Pipe": 993,
+        "Corporate": 718,
+        "Pit Lining": 352,
+        "Fabrication": 162,
+        "Construction": 184,
+        "Shop": 178,
+        "Anchors": 178,
+        "Fencing": 132,
+        "Environmental": 105,
+        "Drilling Tools": 70
       },
       "service_lines": {
         "Casing": {
           "last_date": "2026-10-10",
           "ytd_count": 0,
-          "days_since": 83
+          "days_since": 84
         }
       }
     },
     "Permian": {
-      "man_hours": 1054,
+      "man_hours": 2109,
       "recordables": 0,
       "trir": 0.0,
       "dart": 0.0,
       "dart_cases": 0,
-      "days_since_recordable": 192,
+      "days_since_recordable": 193,
       "last_recordable_date": "2026-06-23",
-      "days_since_lti": 0,
+      "days_since_lti": 1,
       "last_lti_date": null,
       "by_division": {
-        "Rentals": 1054
+        "Rentals": 2109
       },
       "service_lines": {
         "Rentals": {
           "last_date": "2026-06-23",
           "ytd_count": 0,
-          "days_since": 192
+          "days_since": 193
         }
       }
     },
     "BTI": {
-      "man_hours": 810,
+      "man_hours": 1619,
       "recordables": 0,
       "trir": 0.0,
       "dart": 0.0,
       "dart_cases": 0,
-      "days_since_recordable": 0,
+      "days_since_recordable": 1,
       "last_recordable_date": null,
-      "days_since_lti": 0,
+      "days_since_lti": 1,
       "last_lti_date": null,
       "by_division": {
-        "Trucking": 726,
-        "Shop": 84
+        "Trucking": 1451,
+        "Shop": 168
       },
       "service_lines": {}
     },
     "Transcend": {
-      "man_hours": 775,
+      "man_hours": 1550,
       "recordables": 0,
       "trir": 0.0,
       "dart": 0.0,
       "dart_cases": 0,
-      "days_since_recordable": 148,
+      "days_since_recordable": 149,
       "last_recordable_date": "2026-08-06",
-      "days_since_lti": 0,
+      "days_since_lti": 1,
       "last_lti_date": null,
       "by_division": {
-        "TD Rig 20": 187,
-        "TD Rig 4": 159,
-        "TD Rig 18": 157,
-        "TD Rig 16": 143,
-        "Drilling": 121,
-        "TD Rig 12": 7
+        "TD Rig 20": 374,
+        "TD Rig 4": 318,
+        "TD Rig 18": 314,
+        "TD Rig 16": 287,
+        "Drilling": 242,
+        "TD Rig 12": 14
       },
       "service_lines": {
         "Drilling - Rig 18": {
           "last_date": "2026-08-06",
           "ytd_count": 0,
-          "days_since": 148
+          "days_since": 149
         }
       }
     },
     "Valor": {
-      "man_hours": 184,
+      "man_hours": 369,
       "recordables": 0,
       "trir": 0.0,
       "dart": 0.0,
       "dart_cases": 0,
-      "days_since_recordable": 0,
+      "days_since_recordable": 1,
       "last_recordable_date": null,
-      "days_since_lti": 0,
+      "days_since_lti": 1,
       "last_lti_date": null,
       "by_division": {
-        "Downhole Tools": 184
+        "Downhole Tools": 369
       },
       "service_lines": {}
     }
